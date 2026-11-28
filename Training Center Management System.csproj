@@ -46,8 +46,8 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="clsGlobal.cs" />
-    <Compile Include="clsValidation.cs" />
+    <Compile Include="Forms\GlobalClasses\clsGlobal.cs" />
+    <Compile Include="Forms\GlobalClasses\clsValidation.cs" />
     <Compile Include="Forms\Main\frmMain.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -156,28 +156,28 @@
     <Compile Include="Forms\Payments\frmAddEditPayment.Designer.cs">
       <DependentUpon>frmAddEditPayment.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmChangePassword.cs">
+    <Compile Include="Forms\Users\frmChangePassword.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmChangePassword.Designer.cs">
+    <Compile Include="Forms\Users\frmChangePassword.Designer.cs">
       <DependentUpon>frmChangePassword.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmCourseEnrollments.cs">
+    <Compile Include="Forms\Courses\frmCourseEnrollments.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmCourseEnrollments.Designer.cs">
+    <Compile Include="Forms\Courses\frmCourseEnrollments.Designer.cs">
       <DependentUpon>frmCourseEnrollments.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmInstructorCourses.cs">
+    <Compile Include="Forms\Instructors\frmInstructorCourses.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmInstructorCourses.Designer.cs">
+    <Compile Include="Forms\Instructors\frmInstructorCourses.Designer.cs">
       <DependentUpon>frmInstructorCourses.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmLogin.cs">
+    <Compile Include="Forms\Login\frmLogin.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmLogin.Designer.cs">
+    <Compile Include="Forms\Login\frmLogin.Designer.cs">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\People\frmPeople.cs">
@@ -234,10 +234,10 @@
     <Compile Include="Forms\Payments\frmSelectEnrollment.Designer.cs">
       <DependentUpon>frmSelectEnrollment.cs</DependentUpon>
     </Compile>
-    <Compile Include="frmStudentEnrollments.cs">
+    <Compile Include="Forms\Students\frmStudentEnrollments.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="frmStudentEnrollments.Designer.cs">
+    <Compile Include="Forms\Students\frmStudentEnrollments.Designer.cs">
       <DependentUpon>frmStudentEnrollments.cs</DependentUpon>
     </Compile>
     <Compile Include="Program.cs" />
@@ -338,16 +338,16 @@
     <EmbeddedResource Include="Forms\Payments\frmAddEditPayment.resx">
       <DependentUpon>frmAddEditPayment.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmChangePassword.resx">
+    <EmbeddedResource Include="Forms\Users\frmChangePassword.resx">
       <DependentUpon>frmChangePassword.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmCourseEnrollments.resx">
+    <EmbeddedResource Include="Forms\Courses\frmCourseEnrollments.resx">
       <DependentUpon>frmCourseEnrollments.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmInstructorCourses.resx">
+    <EmbeddedResource Include="Forms\Instructors\frmInstructorCourses.resx">
       <DependentUpon>frmInstructorCourses.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmLogin.resx">
+    <EmbeddedResource Include="Forms\Login\frmLogin.resx">
       <DependentUpon>frmLogin.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\People\frmPeople.resx">
@@ -377,7 +377,7 @@
     <EmbeddedResource Include="Forms\Payments\frmSelectEnrollment.resx">
       <DependentUpon>frmSelectEnrollment.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="frmStudentEnrollments.resx">
+    <EmbeddedResource Include="Forms\Students\frmStudentEnrollments.resx">
       <DependentUpon>frmStudentEnrollments.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
