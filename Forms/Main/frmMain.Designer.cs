@@ -41,10 +41,6 @@
             this.monthlyReportToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.instructorReportToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.courseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.settingsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.appearanceToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.filePathsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.languageToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.lblDatetime = new System.Windows.Forms.Label();
             this.lblDate = new System.Windows.Forms.Label();
             this.lblUser = new System.Windows.Forms.Label();
@@ -70,8 +66,7 @@
             this.instructorsToolStripMenuItem,
             this.enrollmentToolStripMenuItem,
             this.paymentsToolStripMenuItem,
-            this.reportsToolStripMenuItem,
-            this.settingsToolStripMenuItem});
+            this.reportsToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(88, 450);
@@ -171,44 +166,6 @@
             this.courseToolStripMenuItem.Size = new System.Drawing.Size(164, 22);
             this.courseToolStripMenuItem.Text = "Co&urse Statics";
             this.courseToolStripMenuItem.Click += new System.EventHandler(this.courseToolStripMenuItem_Click);
-            // 
-            // settingsToolStripMenuItem
-            // 
-            this.settingsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.appearanceToolStripMenuItem,
-            this.filePathsToolStripMenuItem,
-            this.languageToolStripMenuItem});
-            this.settingsToolStripMenuItem.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
-            this.settingsToolStripMenuItem.Name = "settingsToolStripMenuItem";
-            this.settingsToolStripMenuItem.Size = new System.Drawing.Size(75, 19);
-            this.settingsToolStripMenuItem.Text = "Sett&ings";
-            // 
-            // appearanceToolStripMenuItem
-            // 
-            this.appearanceToolStripMenuItem.BackColor = System.Drawing.Color.DarkCyan;
-            this.appearanceToolStripMenuItem.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.appearanceToolStripMenuItem.Name = "appearanceToolStripMenuItem";
-            this.appearanceToolStripMenuItem.Size = new System.Drawing.Size(140, 22);
-            this.appearanceToolStripMenuItem.Text = "A&ppearance ";
-            this.appearanceToolStripMenuItem.Click += new System.EventHandler(this.appearanceToolStripMenuItem_Click);
-            // 
-            // filePathsToolStripMenuItem
-            // 
-            this.filePathsToolStripMenuItem.BackColor = System.Drawing.Color.DarkCyan;
-            this.filePathsToolStripMenuItem.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.filePathsToolStripMenuItem.Name = "filePathsToolStripMenuItem";
-            this.filePathsToolStripMenuItem.Size = new System.Drawing.Size(140, 22);
-            this.filePathsToolStripMenuItem.Text = "&File Paths";
-            this.filePathsToolStripMenuItem.Click += new System.EventHandler(this.filePathsToolStripMenuItem_Click);
-            // 
-            // languageToolStripMenuItem
-            // 
-            this.languageToolStripMenuItem.BackColor = System.Drawing.Color.DarkCyan;
-            this.languageToolStripMenuItem.ForeColor = System.Drawing.Color.WhiteSmoke;
-            this.languageToolStripMenuItem.Name = "languageToolStripMenuItem";
-            this.languageToolStripMenuItem.Size = new System.Drawing.Size(140, 22);
-            this.languageToolStripMenuItem.Text = "L&anguage";
-            this.languageToolStripMenuItem.Click += new System.EventHandler(this.languageToolStripMenuItem_Click);
             // 
             // lblDatetime
             // 
@@ -322,13 +279,9 @@
         private System.Windows.Forms.ToolStripMenuItem coursesToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem enrollmentToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem reportsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem settingsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem monthlyReportToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem instructorReportToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem courseToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem appearanceToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem filePathsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem languageToolStripMenuItem;
         private System.Windows.Forms.Label lblDatetime;
         private System.Windows.Forms.Label lblDate;
         private System.Windows.Forms.Label lblUser;

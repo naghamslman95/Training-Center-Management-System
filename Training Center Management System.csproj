@@ -66,12 +66,6 @@
     <Compile Include="Forms\Students\frmAddEditStudent.Designer.cs">
       <DependentUpon>frmAddEditStudent.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Settings\frmAppearance.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\Settings\frmAppearance.Designer.cs">
-      <DependentUpon>frmAppearance.cs</DependentUpon>
-    </Compile>
     <Compile Include="Forms\Courses\frmCourses.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -84,23 +78,11 @@
     <Compile Include="Forms\Reports\frmCourseStatics.Designer.cs">
       <DependentUpon>frmCourseStatics.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Settings\frmFilePaths.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\Settings\frmFilePaths.Designer.cs">
-      <DependentUpon>frmFilePaths.cs</DependentUpon>
-    </Compile>
     <Compile Include="Forms\Reports\frmInstructorReport.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Forms\Reports\frmInstructorReport.Designer.cs">
       <DependentUpon>frmInstructorReport.cs</DependentUpon>
-    </Compile>
-    <Compile Include="Forms\Settings\frmLanguages.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="Forms\Settings\frmLanguages.Designer.cs">
-      <DependentUpon>frmLanguages.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Reports\frmMonthlyReport.cs">
       <SubType>Form</SubType>
@@ -314,23 +296,14 @@
     <EmbeddedResource Include="Forms\Students\frmAddEditStudent.resx">
       <DependentUpon>frmAddEditStudent.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Settings\frmAppearance.resx">
-      <DependentUpon>frmAppearance.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Courses\frmCourses.resx">
       <DependentUpon>frmCourses.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Reports\frmCourseStatics.resx">
       <DependentUpon>frmCourseStatics.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Settings\frmFilePaths.resx">
-      <DependentUpon>frmFilePaths.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Forms\Reports\frmInstructorReport.resx">
       <DependentUpon>frmInstructorReport.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Settings\frmLanguages.resx">
-      <DependentUpon>frmLanguages.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Reports\frmMonthlyReport.resx">
       <DependentUpon>frmMonthlyReport.cs</DependentUpon>

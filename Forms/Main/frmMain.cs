@@ -58,24 +58,6 @@ namespace Training_Center_Management_System
             frm.ShowDialog();
         }
 
-        private void appearanceToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmAppearance frm = new frmAppearance();
-            frm.ShowDialog();
-        }
-
-        private void filePathsToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmFilePaths frm = new frmFilePaths();
-            frm.ShowDialog();
-        }
-
-        private void languageToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-            frmLanguages frm = new frmLanguages();
-            frm.ShowDialog();
-        }
-
         private void Form1_Load(object sender, EventArgs e)
         {
             usersToolStripMenuItem.Visible = (clsGlobal.CurrentUser.Role == clsUser.enRole.Admin);
