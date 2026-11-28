@@ -220,5 +220,21 @@ namespace TrainingCenter_Data
             }
         }
 
+        public static int GetTotalSeatsPerInstructorCourses(int InstructorID)
+        {
+            string query = @"Select ISNULL(SUM(Courses.TotalSeats), 0) from Courses
+                             WHERE InstructorID = @InstructorID";
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                command.Parameters.Add("@InstructorID", SqlDbType.Int).Value = InstructorID;
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+                if (result == null || result == DBNull.Value)
+                    return 0;
+                return Convert.ToInt32(result);
+            }
+        }
     }
 }

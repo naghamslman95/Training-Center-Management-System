@@ -341,7 +341,23 @@ namespace TrainingCenter_Data
             }
         }
 
-       
+        public static int ActiveEnrollmentsPerInstructor(int InstructorID)
+        {
+            string query = @"Select Count (Enrollments.EnrollmentID) from Enrollments 
+                              Inner join Courses
+                                         on Courses.CourseID = Enrollments.CourseID
+                             WHERE Courses.InstructorID = @InstructorID
+                             And Enrollments.EnrollmentStatus = 1 ";
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                command.Parameters.Add("@InstructorID", SqlDbType.Int).Value = InstructorID;
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+                return Convert.ToInt32(result);
+            }
+        }
 
     }
 }

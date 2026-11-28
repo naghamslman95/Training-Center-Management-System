@@ -142,5 +142,9 @@ namespace TrainingCenter_Business
         {
             return clsCourseData.GetMostPopularCourse();
         }
+        public static int GetTotalSeatsPerInstructorCourses(int InstructorID)
+        {
+           return clsCourseData.GetTotalSeatsPerInstructorCourses(InstructorID);
+        }
     }
 }

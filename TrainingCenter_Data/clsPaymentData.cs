@@ -261,5 +261,25 @@ namespace TrainingCenter_Data
                 return Convert.ToDecimal(result);
             }
         }
+        public static decimal GetTotalPaidByInstructorID(int InstructorID)
+        {
+            string query = @"Select ISNULL(SUM(Payments.PaymentAmount), 0) from Payments
+                             Inner Join Enrollments 
+                                      On Enrollments.EnrollmentID = Payments.EnrollmentID
+                             Inner Join Courses 
+                                      On Courses.CourseID = Enrollments.CourseID
+                             WHERE Courses.InstructorID = @InstructorID";
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                command.Parameters.Add("@InstructorID", SqlDbType.Int).Value = InstructorID;
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+                if (result == null || result == DBNull.Value)
+                    return 0;
+                return Convert.ToDecimal(result);
+            }
+        }
     }
 }

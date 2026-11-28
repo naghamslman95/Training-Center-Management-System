@@ -190,5 +190,20 @@ namespace TrainingCenter_Data
             }
         }
 
+        public static int CoursesCountPerInstructor(int InstructorID)
+        {
+            string query = @"Select Count (Courses.CourseID) from Courses 
+                             WHERE InstructorID = @InstructorID";
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                command.Parameters.Add("@InstructorID", SqlDbType.Int).Value = InstructorID;
+                connection.Open();
+
+                object result = command.ExecuteScalar();
+                return Convert.ToInt32(result);
+            }
+        }
+
     }
 }

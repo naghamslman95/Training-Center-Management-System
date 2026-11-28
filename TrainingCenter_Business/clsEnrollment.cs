@@ -265,6 +265,10 @@ namespace TrainingCenter_Business
             }
             return TotalCount;
         }
+        public static int ActiveEnrollmentsPerInstructor(int InstructorID)
+        {
+            return clsEnrollmentData.ActiveEnrollmentsPerInstructor(InstructorID);
+        }
 
     }
 }

@@ -156,5 +156,9 @@ namespace TrainingCenter_Business
         {
             return clsPaymentData.GetTotalPaidByCourseID(CourseID);
         }
+        public static decimal GetTotalPaidByInstructorID(int InstructorID)
+        {
+            return clsPaymentData.GetTotalPaidByInstructorID(InstructorID);
+        }
     }
 }

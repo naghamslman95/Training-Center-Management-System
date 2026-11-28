@@ -117,5 +117,9 @@ namespace TrainingCenter_Business
         {
             return clsInstructorData.IsInstructorExistByPersonID(ID);
         }
+        public static int CoursesCountPerInstructor(int InstructorID)
+        {
+            return clsInstructorData.CoursesCountPerInstructor(InstructorID);
+        }
     }
 }
