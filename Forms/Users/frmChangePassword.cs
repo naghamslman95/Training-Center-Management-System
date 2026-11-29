@@ -51,7 +51,7 @@ namespace Training_Center_Management_System
             else
                 errorProvider1.SetError(txtConfirmPassword, null);
 
-            if (txtConfirmPassword.Text.Trim() != txtNewPassword.Text.Trim())
+            if (txtConfirmPassword.Text != txtNewPassword.Text)
             {
                 e.Cancel = true;
                 errorProvider1.SetError(txtConfirmPassword, "Please confirm password");
