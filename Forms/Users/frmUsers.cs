@@ -20,7 +20,7 @@ namespace Training_Center_Management_System
             if (dgvUsers.CurrentRow == null)
                 return -1;
             else
-                return (int)dgvUsers.CurrentRow.Cells[0].Value;
+                return (int)dgvUsers.CurrentRow.Cells["UserID"].Value;
         }
         public frmUsers()
         {

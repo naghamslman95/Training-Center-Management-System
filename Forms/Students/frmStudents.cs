@@ -19,7 +19,7 @@ namespace Training_Center_Management_System
             if (dgvStudents.CurrentRow == null)
                 return -1;
             else
-                return (int)dgvStudents.CurrentRow.Cells[0].Value;
+                return (int)dgvStudents.CurrentRow.Cells["StudentID"].Value;
         }
         public frmStudentsList()
         {
