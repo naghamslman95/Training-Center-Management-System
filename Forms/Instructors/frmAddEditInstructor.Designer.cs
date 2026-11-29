@@ -117,7 +117,7 @@
             // txtQualifications
             // 
             this.txtQualifications.Location = new System.Drawing.Point(114, 413);
-            this.txtQualifications.MaxLength = 500;
+            this.txtQualifications.MaxLength = 200;
             this.txtQualifications.Multiline = true;
             this.txtQualifications.Name = "txtQualifications";
             this.txtQualifications.Size = new System.Drawing.Size(499, 49);

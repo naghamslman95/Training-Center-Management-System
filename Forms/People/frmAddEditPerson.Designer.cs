@@ -154,6 +154,7 @@
             // txtFirstName
             // 
             this.txtFirstName.Location = new System.Drawing.Point(145, 51);
+            this.txtFirstName.MaxLength = 50;
             this.txtFirstName.Name = "txtFirstName";
             this.txtFirstName.Size = new System.Drawing.Size(200, 20);
             this.txtFirstName.TabIndex = 1;
@@ -162,6 +163,7 @@
             // txtSecondName
             // 
             this.txtSecondName.Location = new System.Drawing.Point(387, 51);
+            this.txtSecondName.MaxLength = 50;
             this.txtSecondName.Name = "txtSecondName";
             this.txtSecondName.Size = new System.Drawing.Size(200, 20);
             this.txtSecondName.TabIndex = 2;
@@ -170,6 +172,7 @@
             // txtLastName
             // 
             this.txtLastName.Location = new System.Drawing.Point(622, 51);
+            this.txtLastName.MaxLength = 50;
             this.txtLastName.Name = "txtLastName";
             this.txtLastName.Size = new System.Drawing.Size(200, 20);
             this.txtLastName.TabIndex = 3;
@@ -198,6 +201,7 @@
             // txtNationalNo
             // 
             this.txtNationalNo.Location = new System.Drawing.Point(145, 93);
+            this.txtNationalNo.MaxLength = 20;
             this.txtNationalNo.Name = "txtNationalNo";
             this.txtNationalNo.Size = new System.Drawing.Size(200, 20);
             this.txtNationalNo.TabIndex = 4;
@@ -206,6 +210,7 @@
             // txtEmail
             // 
             this.txtEmail.Location = new System.Drawing.Point(145, 178);
+            this.txtEmail.MaxLength = 100;
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(200, 20);
             this.txtEmail.TabIndex = 9;
@@ -225,6 +230,7 @@
             // txtPhone
             // 
             this.txtPhone.Location = new System.Drawing.Point(622, 136);
+            this.txtPhone.MaxLength = 50;
             this.txtPhone.Name = "txtPhone";
             this.txtPhone.Size = new System.Drawing.Size(200, 20);
             this.txtPhone.TabIndex = 8;
