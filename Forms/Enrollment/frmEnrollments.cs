@@ -184,7 +184,7 @@ namespace Training_Center_Management_System
             {
                 if (clsPayment.GetTotalPaidByEnrollmentID(EnrollmentID) > 0)
                 {
-                    MessageBox.Show("Can not delete this enrollment because there are payments linked to it");
+                    MessageBox.Show("Cannot delete this enrollment because there are payments linked to it");
                     return;
                 }
                 if (MessageBox.Show("Are you sure you want to delete enrollment [" + EnrollmentID + "]?",

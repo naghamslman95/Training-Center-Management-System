@@ -158,7 +158,7 @@ namespace Training_Center_Management_System
             {
                 if (clsCourse.HasEnrollments(CourseID))
                 {
-                    MessageBox.Show("Can not delete this course because there are enrollments linked to it");
+                    MessageBox.Show("Cannot delete this course because there are enrollments linked to it");
                     return;
                 }
                 if (MessageBox.Show("Are you sure you want to delete course [" + dgvCourses.CurrentRow.Cells["Title"].Value + "]?",
