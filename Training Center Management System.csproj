@@ -72,11 +72,11 @@
     <Compile Include="Forms\Courses\frmCourses.Designer.cs">
       <DependentUpon>frmCourses.cs</DependentUpon>
     </Compile>
-    <Compile Include="Forms\Reports\frmCourseStatics.cs">
+    <Compile Include="Forms\Reports\frmCourseStatistics.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Include="Forms\Reports\frmCourseStatics.Designer.cs">
-      <DependentUpon>frmCourseStatics.cs</DependentUpon>
+    <Compile Include="Forms\Reports\frmCourseStatistics.Designer.cs">
+      <DependentUpon>frmCourseStatistics.cs</DependentUpon>
     </Compile>
     <Compile Include="Forms\Reports\frmInstructorReport.cs">
       <SubType>Form</SubType>
@@ -305,8 +305,8 @@
     <EmbeddedResource Include="Forms\Courses\frmCourses.resx">
       <DependentUpon>frmCourses.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Forms\Reports\frmCourseStatics.resx">
-      <DependentUpon>frmCourseStatics.cs</DependentUpon>
+    <EmbeddedResource Include="Forms\Reports\frmCourseStatistics.resx">
+      <DependentUpon>frmCourseStatistics.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Forms\Reports\frmInstructorReport.resx">
       <DependentUpon>frmInstructorReport.cs</DependentUpon>

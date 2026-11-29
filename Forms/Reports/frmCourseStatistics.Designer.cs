@@ -1,6 +1,6 @@
 ﻿namespace Training_Center_Management_System
 {
-    partial class frmCourseStatics
+    partial class frmCourseStatistics
     {
         /// <summary>
         /// Required designer variable.
@@ -89,7 +89,7 @@
             this.groupBox1.Size = new System.Drawing.Size(435, 262);
             this.groupBox1.TabIndex = 20;
             this.groupBox1.TabStop = false;
-            this.groupBox1.Text = "Course Statics";
+            this.groupBox1.Text = "Course Statistics";
             // 
             // lblActiveEnrollments
             // 
@@ -247,7 +247,7 @@
             this.lblPopularCourse.TabIndex = 45;
             this.lblPopularCourse.Text = "?????";
             // 
-            // frmCourseStatics
+            // frmCourseStatistics
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -259,8 +259,8 @@
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.cbCourses);
             this.Controls.Add(this.label1);
-            this.Name = "frmCourseStatics";
-            this.Text = "Course Statics";
+            this.Name = "frmCourseStatistics";
+            this.Text = "Course Statistics";
             this.Load += new System.EventHandler(this.frmCourseStatics_Load);
             this.groupBox1.ResumeLayout(false);
             this.groupBox1.PerformLayout();

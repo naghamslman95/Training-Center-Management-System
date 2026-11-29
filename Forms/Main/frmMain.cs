@@ -42,7 +42,7 @@ namespace Training_Center_Management_System
                 MessageBox.Show("Only admins can access reports");
                 return;
             }
-            frmCourseStatics frm = new frmCourseStatics();
+            frmCourseStatistics frm = new frmCourseStatistics();
             frm.ShowDialog();
         }
 

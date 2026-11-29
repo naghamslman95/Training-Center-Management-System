@@ -6,10 +6,10 @@ using TrainingCenter_Business;
 
 namespace Training_Center_Management_System
 {
-    public partial class frmCourseStatics : Form
+    public partial class frmCourseStatistics : Form
     {
         private clsCourse _Course;
-        public frmCourseStatics()
+        public frmCourseStatistics()
         {
             InitializeComponent();
         }
