@@ -27,6 +27,7 @@ namespace Training_Center_Management_System
             {
                 MessageBox.Show("User is not found!");
                 this.Close();
+                return;
             }
             _User = ucUserInfo1.SelectedUserInfo;
         }
