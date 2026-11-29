@@ -105,7 +105,15 @@ namespace Training_Center_Management_System
                 MessageBox.Show("Some fields are not valid");
                 return;
             }
-            _Course.Title = txtTitle.Text.Trim();
+            if (_Mode == enMode.Update)
+            {
+                if ((int)nudTotalSeats.Value < clsEnrollment.ActiveEnrollmentsPerCourse(_Course.CourseID))
+                {
+                    MessageBox.Show("Total seats cannot be less than the number of active enrollments");
+                    return;
+                }
+            }
+                _Course.Title = txtTitle.Text.Trim();
             _Course.InstructorID = Convert.ToInt32(cbInstructors.SelectedValue);
             _Course.Duration = (int)nudDuration.Value;
             _Course.Price = nudPrice.Value;
