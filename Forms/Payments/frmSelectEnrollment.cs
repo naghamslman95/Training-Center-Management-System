@@ -43,6 +43,7 @@ namespace Training_Center_Management_System
         private void PersonSelected(object sender, int PersonID)
         {
             dgvStudentEnrollments.DataSource = null;
+            _UpdateRecordCount();
             if (PersonID == -1)
             {
                 _Student = null;
