@@ -81,6 +81,12 @@ namespace Training_Center_Management_System
             string FilterColumn = cbFilter.Text;
             if (cbFilter.Text == "EnrollmentID")
             {
+                if (!int.TryParse(txtFilter.Text.Trim(), out int ID))
+                {
+                    DTEnrollments.DefaultView.RowFilter = "";
+                    _UpdateRecordCount();
+                    return;
+                }
                 DTEnrollments.DefaultView.RowFilter = $"[{FilterColumn}] = {txtFilter.Text.Trim()}";
             }
             else if (cbFilter.Text == "TotalPrice")

@@ -64,6 +64,12 @@ namespace Training_Center_Management_System
             if (cbFilter.Text == "CourseID" || cbFilter.Text == "InstructorID" || cbFilter.Text == "Duration"
                 || cbFilter.Text == "TotalSeats")
             {
+                if (!int.TryParse(txtFilter.Text.Trim(), out int ID))
+                {
+                    DTCourses.DefaultView.RowFilter = "";
+                    _UpdateRecordCount();
+                    return;
+                }
                 DTCourses.DefaultView.RowFilter = $"[{FilterColumn}] = {txtFilter.Text.Trim()}";
             }
             else if (cbFilter.Text == "Price")

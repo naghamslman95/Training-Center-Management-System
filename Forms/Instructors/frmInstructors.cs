@@ -62,6 +62,12 @@ namespace Training_Center_Management_System
             string FilterColumn = cbFilter.Text;
             if (cbFilter.Text == "InstructorID" || cbFilter.Text == "PersonID")
             {
+                if (!int.TryParse(txtFilter.Text.Trim(), out int ID))
+                {
+                    DTInstructors.DefaultView.RowFilter = "";
+                    _UpdateRecordCount();
+                    return;
+                }
                 DTInstructors.DefaultView.RowFilter = $"[{FilterColumn}] = {txtFilter.Text.Trim()}";
             }
 

@@ -72,6 +72,12 @@ namespace Training_Center_Management_System
             string FilterColumn = cbFilter.Text;
             if (cbFilter.Text == "PaymentID")
             {
+                if (!int.TryParse(txtFilter.Text.Trim(), out int ID))
+                {
+                    DTPayments.DefaultView.RowFilter = "";
+                    _UpdateRecordCount();
+                    return;
+                }
                 DTPayments.DefaultView.RowFilter = $"[{FilterColumn}] = {txtFilter.Text.Trim()}";
             }
             else if (cbFilter.Text == "TotalPrice" || cbFilter.Text == "PaymentAmount")

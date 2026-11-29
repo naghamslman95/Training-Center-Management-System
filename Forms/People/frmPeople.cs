@@ -85,7 +85,15 @@ namespace Training_Center_Management_System
             }
             string FilterColumn = cbFilter.Text;
             if (cbFilter.Text == "PersonID")
-                DTPeople.DefaultView.RowFilter = $"[{FilterColumn}] = {txtFilter.Text.Trim()}";
+            {
+                if (!int.TryParse(txtFilter.Text.Trim(), out int ID))
+                {
+                    DTPeople.DefaultView.RowFilter = "";
+                    _UpdateRecordCount();
+                    return;
+                }
+                DTPeople.DefaultView.RowFilter = $"[{FilterColumn}] = {ID}";
+            }
             else
             {
                 string Value = txtFilter.Text.Trim().Replace("'", "''");
