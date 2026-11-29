@@ -97,9 +97,19 @@
             0,
             0,
             0});
+            this.nudPaymentAmount.Minimum = new decimal(new int[] {
+            1,
+            0,
+            0,
+            65536});
             this.nudPaymentAmount.Name = "nudPaymentAmount";
             this.nudPaymentAmount.Size = new System.Drawing.Size(120, 20);
             this.nudPaymentAmount.TabIndex = 46;
+            this.nudPaymentAmount.Value = new decimal(new int[] {
+            1,
+            0,
+            0,
+            65536});
             this.nudPaymentAmount.Validating += new System.ComponentModel.CancelEventHandler(this.nudPaymentAmount_Validating);
             // 
             // label2
