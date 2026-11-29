@@ -84,7 +84,7 @@ namespace Training_Center_Management_System
             if (string.IsNullOrEmpty(Temp.Text.Trim()))
             {
                 e.Cancel = true;
-                errorProvider1.SetError(Temp, "This Field Is Requied");
+                errorProvider1.SetError(Temp, "This Field Is Required");
             }
             else
                 errorProvider1.SetError(Temp, null);
@@ -159,7 +159,7 @@ namespace Training_Center_Management_System
                 this.DialogResult = DialogResult.OK;
             }
             else
-                MessageBox.Show("Error:Data  was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Error:Data was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
         }
 

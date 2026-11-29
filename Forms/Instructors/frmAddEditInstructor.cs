@@ -113,7 +113,7 @@ namespace Training_Center_Management_System
                     this.DialogResult = DialogResult.OK;
                 }
                 else
-                    MessageBox.Show("Error:Data  was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    MessageBox.Show("Error:Data was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
             }
             else
