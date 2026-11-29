@@ -46,6 +46,7 @@ namespace Training_Center_Management_System
         public void ResetUserInfo()
         {
             _UserID = -1;
+            _User = null;
             lblUserID.Text = "???";
             lblUserName.Text = "???";
             lblRole.Text = "???";

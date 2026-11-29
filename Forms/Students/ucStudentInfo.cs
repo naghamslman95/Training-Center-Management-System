@@ -45,6 +45,7 @@ namespace Training_Center_Management_System
         private void ResetStudentInfo()
         {
             _StudentID = -1;
+            _Student = null;
             lblStudentID.Text = "???";
             lblStatus.Text = "???";
             lblCreatedBy.Text = "???";

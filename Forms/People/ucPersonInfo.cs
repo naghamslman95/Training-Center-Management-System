@@ -65,6 +65,7 @@ namespace Training_Center_Management_System
         public void ResetPersonInfo()
         {
             _PersonID = -1;
+            Person = null;
             lblPersonID.Text = "????";
             lblName.Text = "????";
             lblNationalNo.Text = "????";
