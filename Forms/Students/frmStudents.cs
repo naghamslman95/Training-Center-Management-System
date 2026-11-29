@@ -51,6 +51,9 @@ namespace Training_Center_Management_System
 
         private void cbFilter_SelectedIndexChanged(object sender, EventArgs e)
         {
+            DTStudents.DefaultView.RowFilter = "";
+            _UpdateRecordCount();
+
             if (cbFilter.Text == "Status")
             {
                 txtFilter.Visible = false;

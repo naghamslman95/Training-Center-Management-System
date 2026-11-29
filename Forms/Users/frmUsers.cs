@@ -52,6 +52,9 @@ namespace Training_Center_Management_System
 
         private void cbFilter_SelectedIndexChanged(object sender, EventArgs e)
         {
+            DTUsers.DefaultView.RowFilter = "";
+            _UpdateRecordCount();
+
             if (cbFilter.Text == "IsActive")
             {
                 txtFilter.Visible = false;
