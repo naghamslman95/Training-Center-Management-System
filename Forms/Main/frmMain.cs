@@ -10,20 +10,8 @@ namespace Training_Center_Management_System
         public frmMain()
         {
             InitializeComponent();
-            foreach (Control ctrl in this.Controls)
-            {
-                if (ctrl is MdiClient)
-                {
-                    ctrl.BackColor = Color.Teal; 
-                }
-            }
             this.DoubleBuffered = true;
-
-            this.SetStyle(ControlStyles.SupportsTransparentBackColor, true);
-
             this.BackgroundImageLayout = ImageLayout.Stretch;
-            Application.EnableVisualStyles();
-
         }
         private void monthlyReportToolStripMenuItem_Click(object sender, EventArgs e)
         {
