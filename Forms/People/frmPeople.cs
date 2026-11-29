@@ -167,7 +167,7 @@ namespace Training_Center_Management_System
         {
             if (SelectedPersonID() != -1)
             {
-                if (MessageBox.Show("Are you sure you want to delete person [" + SelectedPersonID() + "]?",
+                if (MessageBox.Show("Are you sure you want to delete person [" + dgvPeople.CurrentRow.Cells["FullName"].Value + "]?",
                 "Confirm Delete", MessageBoxButtons.OKCancel, MessageBoxIcon.Question) == DialogResult.OK)
                 {
                     if (clsPerson.DeletePerson(SelectedPersonID()))

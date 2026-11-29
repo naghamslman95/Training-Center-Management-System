@@ -179,7 +179,7 @@ namespace Training_Center_Management_System
                     MessageBox.Show("Can not delete this student because there are enrollments linked to it");
                     return;
                 }
-                if (MessageBox.Show("Are you sure you want to delete Student [" + StudentID + "]?",
+                if (MessageBox.Show("Are you sure you want to delete Student [" + dgvStudents.CurrentRow.Cells["FullName"].Value + "]?",
             "Confirm Delete", MessageBoxButtons.OKCancel, MessageBoxIcon.Question) == DialogResult.OK)
                 {
                     if (clsStudent.DeleteStudent(StudentID))

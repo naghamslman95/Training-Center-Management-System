@@ -134,7 +134,7 @@ namespace Training_Center_Management_System
                     MessageBox.Show("Can not delete this instructor because there are courses linked to it");
                     return;
                 }
-                if (MessageBox.Show("Are you sure you want to delete Instructor [" + InstructorID + "]?",
+                if (MessageBox.Show("Are you sure you want to delete Instructor [" + dgvInstructors.CurrentRow.Cells["FullName"].Value + "]?",
             "Confirm Delete", MessageBoxButtons.OKCancel, MessageBoxIcon.Question) == DialogResult.OK)
                 {
                     if (clsInstructor.DeleteInstructor(InstructorID))
