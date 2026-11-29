@@ -1,7 +1,6 @@
 ﻿using System;
 using System.ComponentModel;
 using System.Data;
-using System.Security.Claims;
 using System.Windows.Forms;
 using TrainingCenter_Business;
 
@@ -147,7 +146,7 @@ namespace Training_Center_Management_System
             if (nudPaidAmount.Value > nudTotalPrice.Value)
             {
                 e.Cancel = true;
-                errorProvider1.SetError(nudPaidAmount, "Paid amount can not exceed the total price");
+                errorProvider1.SetError(nudPaidAmount, "Paid amount cannot exceed the total price");
                 return;
             }
             else
@@ -199,7 +198,7 @@ namespace Training_Center_Management_System
 
             if (!_Enrollment.Save())
             {
-                MessageBox.Show("Error:Data  was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Error: Data was not Saved Successfully", "Fail", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 return;
             }
             if (nudPaidAmount.Value > 0)
