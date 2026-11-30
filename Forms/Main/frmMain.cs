@@ -13,7 +13,6 @@ namespace Training_Center_Management_System
             clsTheme.ApplyTheme(this);
             ApplyThemeOnMenuStrip();
             this.DoubleBuffered = true;
-            this.BackgroundImageLayout = ImageLayout.Stretch;
         }
         private void ApplyThemeOnMenuStrip()
         {
@@ -153,6 +152,11 @@ namespace Training_Center_Management_System
         {
             frmChangePassword frm = new frmChangePassword();
             frm.ShowDialog();
+        }
+
+        private void label2_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

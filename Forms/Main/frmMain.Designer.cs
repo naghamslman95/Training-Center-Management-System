@@ -50,10 +50,13 @@
             this.lblUser = new System.Windows.Forms.Label();
             this.pnlTimeAndUser = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
-            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.menuStrip1.SuspendLayout();
             this.pnlTimeAndUser.SuspendLayout();
+            this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -74,7 +77,7 @@
             this.accountSettingsToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(116, 450);
+            this.menuStrip1.Size = new System.Drawing.Size(116, 297);
             this.menuStrip1.TabIndex = 1;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -82,7 +85,7 @@
             // 
             this.peopleToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.peopleToolStripMenuItem.Name = "peopleToolStripMenuItem";
-            this.peopleToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.peopleToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.peopleToolStripMenuItem.Text = "&People";
             this.peopleToolStripMenuItem.Click += new System.EventHandler(this.peopleToolStripMenuItem_Click);
             // 
@@ -90,7 +93,7 @@
             // 
             this.usersToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.usersToolStripMenuItem.Name = "usersToolStripMenuItem";
-            this.usersToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.usersToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.usersToolStripMenuItem.Text = "&Users";
             this.usersToolStripMenuItem.Click += new System.EventHandler(this.usersToolStripMenuItem_Click);
             // 
@@ -98,7 +101,7 @@
             // 
             this.studentsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.studentsToolStripMenuItem.Name = "studentsToolStripMenuItem";
-            this.studentsToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.studentsToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.studentsToolStripMenuItem.Text = "S&tudents";
             this.studentsToolStripMenuItem.Click += new System.EventHandler(this.studentsToolStripMenuItem_Click);
             // 
@@ -106,7 +109,7 @@
             // 
             this.coursesToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.coursesToolStripMenuItem.Name = "coursesToolStripMenuItem";
-            this.coursesToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.coursesToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.coursesToolStripMenuItem.Text = "&Courses";
             this.coursesToolStripMenuItem.Click += new System.EventHandler(this.coursesToolStripMenuItem_Click);
             // 
@@ -114,7 +117,7 @@
             // 
             this.instructorsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.instructorsToolStripMenuItem.Name = "instructorsToolStripMenuItem";
-            this.instructorsToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.instructorsToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.instructorsToolStripMenuItem.Text = "I&nstructors";
             this.instructorsToolStripMenuItem.Click += new System.EventHandler(this.instructorsToolStripMenuItem_Click);
             // 
@@ -122,7 +125,7 @@
             // 
             this.enrollmentToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.enrollmentToolStripMenuItem.Name = "enrollmentToolStripMenuItem";
-            this.enrollmentToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.enrollmentToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.enrollmentToolStripMenuItem.Text = "&Enrollments";
             this.enrollmentToolStripMenuItem.Click += new System.EventHandler(this.enrollmentToolStripMenuItem_Click);
             // 
@@ -130,7 +133,7 @@
             // 
             this.paymentsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.paymentsToolStripMenuItem.Name = "paymentsToolStripMenuItem";
-            this.paymentsToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.paymentsToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.paymentsToolStripMenuItem.Text = "Pa&yments";
             this.paymentsToolStripMenuItem.Click += new System.EventHandler(this.paymentsToolStripMenuItem_Click);
             // 
@@ -142,7 +145,7 @@
             this.courseToolStripMenuItem});
             this.reportsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.reportsToolStripMenuItem.Name = "reportsToolStripMenuItem";
-            this.reportsToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.reportsToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.reportsToolStripMenuItem.Text = "&Reports";
             // 
             // monthlyReportToolStripMenuItem
@@ -180,7 +183,7 @@
             this.logoutToolStripMenuItem});
             this.accountSettingsToolStripMenuItem.ForeColor = System.Drawing.Color.Black;
             this.accountSettingsToolStripMenuItem.Name = "accountSettingsToolStripMenuItem";
-            this.accountSettingsToolStripMenuItem.Size = new System.Drawing.Size(113, 19);
+            this.accountSettingsToolStripMenuItem.Size = new System.Drawing.Size(103, 19);
             this.accountSettingsToolStripMenuItem.Text = "&Account Settings";
             // 
             // currentUserInfoToolStripMenuItem
@@ -240,7 +243,7 @@
             this.pnlTimeAndUser.Controls.Add(this.lblUser);
             this.pnlTimeAndUser.Controls.Add(this.lblDate);
             this.pnlTimeAndUser.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnlTimeAndUser.Location = new System.Drawing.Point(116, 414);
+            this.pnlTimeAndUser.Location = new System.Drawing.Point(116, 261);
             this.pnlTimeAndUser.Name = "pnlTimeAndUser";
             this.pnlTimeAndUser.Size = new System.Drawing.Size(684, 36);
             this.pnlTimeAndUser.TabIndex = 9;
@@ -257,32 +260,59 @@
             this.label1.TabIndex = 9;
             this.label1.Text = "User: ";
             // 
-            // pictureBox1
-            // 
-            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
-            this.pictureBox1.Image = global::Training_Center_Management_System.Properties.Resources.logo___;
-            this.pictureBox1.Location = new System.Drawing.Point(0, 376);
-            this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(80, 74);
-            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
-            this.pictureBox1.TabIndex = 12;
-            this.pictureBox1.TabStop = false;
-            // 
             // timer1
             // 
             this.timer1.Enabled = true;
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
+            // panel1
+            // 
+            this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
+            this.panel1.Controls.Add(this.label2);
+            this.panel1.Controls.Add(this.pictureBox1);
+            this.panel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
+            this.panel1.Location = new System.Drawing.Point(346, 36);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(187, 172);
+            this.panel1.TabIndex = 13;
+            // 
+            // label2
+            // 
+            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
+            this.label2.ForeColor = System.Drawing.Color.Black;
+            this.label2.Location = new System.Drawing.Point(23, 133);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(155, 26);
+            this.label2.TabIndex = 10;
+            this.label2.Text = "WELCOME :)";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox1.Image = global::Training_Center_Management_System.Properties.Resources.logo_transparent;
+            this.pictureBox1.Location = new System.Drawing.Point(36, 12);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(121, 107);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 12;
+            this.pictureBox1.TabStop = false;
+            // 
             // frmMain
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = global::Training_Center_Management_System.Properties.Resources.backgroundTeal1;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.pictureBox1);
+            this.ClientSize = new System.Drawing.Size(800, 297);
+            this.Controls.Add(this.panel1);
             this.Controls.Add(this.pnlTimeAndUser);
             this.Controls.Add(this.lblDatetime);
             this.Controls.Add(this.menuStrip1);
@@ -295,6 +325,8 @@
             this.menuStrip1.PerformLayout();
             this.pnlTimeAndUser.ResumeLayout(false);
             this.pnlTimeAndUser.PerformLayout();
+            this.panel1.ResumeLayout(false);
+            this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -326,6 +358,8 @@
         private System.Windows.Forms.ToolStripMenuItem currentUserInfoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem changePasswordToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem logoutToolStripMenuItem;
+        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.Label label2;
     }
 }
 
