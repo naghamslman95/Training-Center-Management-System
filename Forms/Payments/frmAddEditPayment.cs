@@ -20,11 +20,15 @@ namespace Training_Center_Management_System
             InitializeComponent();
             _PaymentID = PaymentID;
             _Mode = enMode.Update;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
         public frmAddEditPayment()
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
 
         private void _ResetDefaultValues()

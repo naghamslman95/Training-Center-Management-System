@@ -13,6 +13,8 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _UserID = UserID;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
 
         private void frmResetPassword_Load(object sender, EventArgs e)

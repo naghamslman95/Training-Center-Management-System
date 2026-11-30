@@ -11,6 +11,7 @@ namespace Training_Center_Management_System
         public frmInstructorReport()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
         }
         private bool _FillInstructorsComboBox()
         {

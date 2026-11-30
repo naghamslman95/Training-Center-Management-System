@@ -32,7 +32,7 @@
             this.label10 = new System.Windows.Forms.Label();
             this.lblTotalSeats = new System.Windows.Forms.Label();
             this.lblPrice = new System.Windows.Forms.Label();
-            this.lblTitle = new System.Windows.Forms.Label();
+            this.lblCourseTitle = new System.Windows.Forms.Label();
             this.lblInstructor = new System.Windows.Forms.Label();
             this.lblDuration = new System.Windows.Forms.Label();
             this.lblCourseID = new System.Windows.Forms.Label();
@@ -88,15 +88,15 @@
             this.lblPrice.TabIndex = 13;
             this.lblPrice.Text = "?????";
             // 
-            // lblTitle
+            // lblCourseTitle
             // 
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitle.Location = new System.Drawing.Point(108, 81);
-            this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(38, 17);
-            this.lblTitle.TabIndex = 11;
-            this.lblTitle.Text = "?????";
+            this.lblCourseTitle.AutoSize = true;
+            this.lblCourseTitle.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCourseTitle.Location = new System.Drawing.Point(108, 81);
+            this.lblCourseTitle.Name = "lblCourseTitle";
+            this.lblCourseTitle.Size = new System.Drawing.Size(38, 17);
+            this.lblCourseTitle.TabIndex = 11;
+            this.lblCourseTitle.Text = "?????";
             // 
             // lblInstructor
             // 
@@ -196,7 +196,7 @@
             this.groupBox1.Controls.Add(this.label10);
             this.groupBox1.Controls.Add(this.lblTotalSeats);
             this.groupBox1.Controls.Add(this.lblPrice);
-            this.groupBox1.Controls.Add(this.lblTitle);
+            this.groupBox1.Controls.Add(this.lblCourseTitle);
             this.groupBox1.Controls.Add(this.lblInstructor);
             this.groupBox1.Controls.Add(this.lblDuration);
             this.groupBox1.Controls.Add(this.lblCourseID);
@@ -254,7 +254,7 @@
         private System.Windows.Forms.Label label10;
         private System.Windows.Forms.Label lblTotalSeats;
         private System.Windows.Forms.Label lblPrice;
-        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.Label lblCourseTitle;
         private System.Windows.Forms.Label lblInstructor;
         private System.Windows.Forms.Label lblDuration;
         private System.Windows.Forms.Label lblCourseID;

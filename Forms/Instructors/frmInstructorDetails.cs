@@ -10,6 +10,7 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _InstructorID = instructorID;
+            clsTheme.ApplyTheme(this);
         }
 
         private void frmInstructorDetails_Load(object sender, EventArgs e)

@@ -21,6 +21,8 @@ namespace Training_Center_Management_System
             InitializeComponent();
             ucPersonInfoWithFilter1.DataBack += PersonSelected;
             ucPersonInfoWithFilter1.ShowAddPerson = false;
+            clsTheme.ApplyTheme(this);
+            btnSelect.BackColor = clsTheme.Accent;
         }
         private void _RefreshEnrollmentsList()
         {

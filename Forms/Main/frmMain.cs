@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 using TrainingCenter_Business;
 
@@ -9,8 +10,31 @@ namespace Training_Center_Management_System
         public frmMain()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
+            ApplyThemeOnMenuStrip();
             this.DoubleBuffered = true;
             this.BackgroundImageLayout = ImageLayout.Stretch;
+        }
+        private void ApplyThemeOnMenuStrip()
+        {
+            menuStrip1.BackColor = clsTheme.Primary;
+            menuStrip1.ForeColor = Color.White;
+            menuStrip1.Renderer = new ToolStripProfessionalRenderer(new clsMenuColorTable());
+            foreach (ToolStripItem item in menuStrip1.Items)
+                _ApplyToMenuItem(item, clsTheme.MenuFont);
+        }
+
+        private void _ApplyToMenuItem(ToolStripItem item, Font font)
+        {
+            item.BackColor = clsTheme.Primary;
+            item.ForeColor = Color.White;
+            item.Font = font;
+
+            if (item is ToolStripMenuItem menuItem)
+            {
+                foreach (ToolStripItem subItem in menuItem.DropDownItems)
+                    _ApplyToMenuItem(subItem, clsTheme.MainFont);
+            }
         }
         private void monthlyReportToolStripMenuItem_Click(object sender, EventArgs e)
         {

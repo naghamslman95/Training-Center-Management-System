@@ -33,7 +33,7 @@ namespace Training_Center_Management_System
         {
             this.components = new System.ComponentModel.Container();
             this.cbIsActiveFilter = new System.Windows.Forms.ComboBox();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
             this.ResetPasswordToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.deleteToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -67,15 +67,15 @@ namespace Training_Center_Management_System
             this.cbIsActiveFilter.TabIndex = 24;
             this.cbIsActiveFilter.SelectedIndexChanged += new System.EventHandler(this.cbIsActiveFilter_SelectedIndexChanged);
             // 
-            // label1
+            // lblTitle
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.Location = new System.Drawing.Point(198, 18);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(175, 32);
-            this.label1.TabIndex = 16;
-            this.label1.Text = "Manage Users";
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.Location = new System.Drawing.Point(198, 18);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(175, 32);
+            this.lblTitle.TabIndex = 16;
+            this.lblTitle.Text = "Manage Users";
             // 
             // ResetPasswordToolStripMenuItem
             // 
@@ -224,7 +224,7 @@ namespace Training_Center_Management_System
             this.ClientSize = new System.Drawing.Size(562, 384);
             this.Controls.Add(this.btnAdd);
             this.Controls.Add(this.cbIsActiveFilter);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.txtFilter);
             this.Controls.Add(this.cbFilter);
             this.Controls.Add(this.label2);
@@ -244,7 +244,7 @@ namespace Training_Center_Management_System
         #endregion
 
         private System.Windows.Forms.ComboBox cbIsActiveFilter;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.ToolStripMenuItem ResetPasswordToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem deleteToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem editToolStripMenuItem;

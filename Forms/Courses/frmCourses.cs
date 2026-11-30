@@ -19,6 +19,8 @@ namespace Training_Center_Management_System
         public frmCourses()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
+            btnAdd.BackColor = clsTheme.Accent;
         }
         private void _RefreshCoursesList()
         {

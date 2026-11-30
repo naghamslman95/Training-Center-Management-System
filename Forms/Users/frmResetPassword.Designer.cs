@@ -140,7 +140,7 @@
             this.Controls.Add(this.lblTitle);
             this.Controls.Add(this.ucUserInfo1);
             this.Name = "frmResetPassword";
-            this.Text = "frmResetPassword";
+            this.Text = "Reset Password";
             this.Load += new System.EventHandler(this.frmResetPassword_Load);
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);

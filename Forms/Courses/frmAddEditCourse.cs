@@ -16,12 +16,16 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
         public frmAddEditCourse(int CourseID)
         {
             InitializeComponent();
             _CourseID = CourseID;
             _Mode = enMode.Update;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
 
         private void _ResetDefaultValues()

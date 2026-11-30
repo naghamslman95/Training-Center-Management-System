@@ -39,7 +39,7 @@ namespace Training_Center_Management_System
         {
             _CourseID = Course.CourseID;
             lblCourseID.Text = Course.CourseID.ToString();
-            lblTitle.Text = Course.Title;
+            lblCourseTitle.Text = Course.Title;
             lblInstructor.Text = Course.InstructorInfo.PersonInfo.FullName;
             lblDuration.Text = Course.Duration.ToString();
             lblPrice.Text = Course.Price.ToString();

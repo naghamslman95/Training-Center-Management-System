@@ -10,6 +10,7 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _StudentID = StudentID;
+            clsTheme.ApplyTheme(this);
         }
 
         private void btnClose_Click(object sender, EventArgs e)

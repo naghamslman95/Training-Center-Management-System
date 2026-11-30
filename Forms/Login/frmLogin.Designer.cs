@@ -32,9 +32,9 @@
             this.btnLogin = new System.Windows.Forms.Button();
             this.txtPassword = new System.Windows.Forms.TextBox();
             this.txtUserName = new System.Windows.Forms.TextBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label1 = new System.Windows.Forms.Label();
+            this.lblPasswordTxt = new System.Windows.Forms.Label();
+            this.lblUserNameTxt = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // splitter1
@@ -72,38 +72,38 @@
             this.txtUserName.Size = new System.Drawing.Size(186, 20);
             this.txtUserName.TabIndex = 1;
             // 
-            // label3
+            // lblPasswordTxt
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.Location = new System.Drawing.Point(388, 174);
-            this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(67, 17);
-            this.label3.TabIndex = 10;
-            this.label3.Text = "Password:";
+            this.lblPasswordTxt.AutoSize = true;
+            this.lblPasswordTxt.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPasswordTxt.Location = new System.Drawing.Point(388, 174);
+            this.lblPasswordTxt.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblPasswordTxt.Name = "lblPasswordTxt";
+            this.lblPasswordTxt.Size = new System.Drawing.Size(67, 17);
+            this.lblPasswordTxt.TabIndex = 10;
+            this.lblPasswordTxt.Text = "Password:";
             // 
-            // label2
+            // lblUserNameTxt
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(388, 124);
-            this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(70, 17);
-            this.label2.TabIndex = 9;
-            this.label2.Text = "Username:";
+            this.lblUserNameTxt.AutoSize = true;
+            this.lblUserNameTxt.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblUserNameTxt.Location = new System.Drawing.Point(388, 124);
+            this.lblUserNameTxt.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblUserNameTxt.Name = "lblUserNameTxt";
+            this.lblUserNameTxt.Size = new System.Drawing.Size(70, 17);
+            this.lblUserNameTxt.TabIndex = 9;
+            this.lblUserNameTxt.Text = "Username:";
             // 
-            // label1
+            // lblTitle
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
-            this.label1.Location = new System.Drawing.Point(404, 39);
-            this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(239, 30);
-            this.label1.TabIndex = 8;
-            this.label1.Text = "Login to your account";
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 16F, System.Drawing.FontStyle.Bold);
+            this.lblTitle.Location = new System.Drawing.Point(404, 39);
+            this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(239, 30);
+            this.lblTitle.TabIndex = 8;
+            this.lblTitle.Text = "Login to your account";
             // 
             // frmLogin
             // 
@@ -115,9 +115,9 @@
             this.Controls.Add(this.btnLogin);
             this.Controls.Add(this.txtPassword);
             this.Controls.Add(this.txtUserName);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblPasswordTxt);
+            this.Controls.Add(this.lblUserNameTxt);
+            this.Controls.Add(this.lblTitle);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
             this.MaximizeBox = false;
             this.MinimizeBox = false;
@@ -135,8 +135,8 @@
         private System.Windows.Forms.Button btnLogin;
         private System.Windows.Forms.TextBox txtPassword;
         private System.Windows.Forms.TextBox txtUserName;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label lblPasswordTxt;
+        private System.Windows.Forms.Label lblUserNameTxt;
+        private System.Windows.Forms.Label lblTitle;
     }
 }

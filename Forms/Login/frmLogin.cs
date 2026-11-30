@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 using TrainingCenter_Business;
 
@@ -9,6 +10,8 @@ namespace Training_Center_Management_System
         public frmLogin()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
+            btnLogin.BackColor = clsTheme.Accent;
         }
 
         private void btnLogin_Click(object sender, EventArgs e)

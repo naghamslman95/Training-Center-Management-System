@@ -14,6 +14,7 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _StudentID = StudentID;
+            clsTheme.ApplyTheme(this);
         }
         private void _RefreshEnrollmentsList()
         {

@@ -18,6 +18,8 @@ namespace Training_Center_Management_System
         public frmStudentsList()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
+            btnAdd.BackColor = clsTheme.Accent;
         }
         private void _RefreshStudentsList()
         {

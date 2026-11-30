@@ -9,6 +9,7 @@ namespace Training_Center_Management_System
         public frmMonthlyReport()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
         }
 
         private void frmMonthlyReport_Load(object sender, EventArgs e)

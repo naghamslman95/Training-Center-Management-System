@@ -18,12 +18,16 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
         public frmAddEditEnrollment(int EnrollmentID)
         {
             InitializeComponent();
             _Mode = enMode.Update;
             _EnrollmentID = EnrollmentID;
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
         private bool _FillCoursesComboBox()
         {

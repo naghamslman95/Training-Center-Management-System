@@ -10,6 +10,7 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _EnrollmentID = EnrollmentID;
+            clsTheme.ApplyTheme(this);
         }
 
         private void frmEnrollmentDetails_Load(object sender, EventArgs e)

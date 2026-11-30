@@ -12,6 +12,7 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _PaymentID = paymentID;
+            clsTheme.ApplyTheme(this);
         }
 
         private void frmPaymentDetails_Load(object sender, EventArgs e)

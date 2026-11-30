@@ -10,6 +10,8 @@ namespace Training_Center_Management_System
         public frmChangePassword()
         {
             InitializeComponent();
+            clsTheme.ApplyTheme(this);
+            btnSave.BackColor = clsTheme.Accent;
         }
 
         private void _ValidateEmptyTextBox(object sender, CancelEventArgs e)
