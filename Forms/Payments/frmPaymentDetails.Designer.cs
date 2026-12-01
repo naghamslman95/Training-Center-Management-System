@@ -48,26 +48,24 @@
             this.btnClose.Anchor = System.Windows.Forms.AnchorStyles.Bottom;
             this.btnClose.CausesValidation = false;
             this.btnClose.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnClose.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnClose.Location = new System.Drawing.Point(277, 408);
+            this.btnClose.Location = new System.Drawing.Point(267, 401);
             this.btnClose.Name = "btnClose";
             this.btnClose.Size = new System.Drawing.Size(100, 30);
-            this.btnClose.TabIndex = 44;
+            this.btnClose.TabIndex = 1;
             this.btnClose.Text = "Close";
             this.btnClose.UseVisualStyleBackColor = true;
             // 
             // lblTitle
             // 
             this.lblTitle.Anchor = System.Windows.Forms.AnchorStyles.Top;
-            this.lblTitle.AutoSize = true;
-            this.lblTitle.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblTitle.ForeColor = System.Drawing.Color.Black;
-            this.lblTitle.Location = new System.Drawing.Point(186, 9);
+            this.lblTitle.Location = new System.Drawing.Point(1, 1);
             this.lblTitle.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblTitle.Name = "lblTitle";
-            this.lblTitle.Size = new System.Drawing.Size(198, 32);
+            this.lblTitle.Size = new System.Drawing.Size(643, 45);
             this.lblTitle.TabIndex = 43;
             this.lblTitle.Text = "Payment Details";
+            this.lblTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // gbPaymentInfo
             // 
@@ -79,8 +77,7 @@
             this.gbPaymentInfo.Controls.Add(this.label3);
             this.gbPaymentInfo.Controls.Add(this.label2);
             this.gbPaymentInfo.Controls.Add(this.label1);
-            this.gbPaymentInfo.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.gbPaymentInfo.Location = new System.Drawing.Point(14, 319);
+            this.gbPaymentInfo.Location = new System.Drawing.Point(12, 319);
             this.gbPaymentInfo.Margin = new System.Windows.Forms.Padding(5);
             this.gbPaymentInfo.Name = "gbPaymentInfo";
             this.gbPaymentInfo.Padding = new System.Windows.Forms.Padding(5);
@@ -92,114 +89,110 @@
             // lblCreatedBy
             // 
             this.lblCreatedBy.AutoSize = true;
-            this.lblCreatedBy.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
-            this.lblCreatedBy.Location = new System.Drawing.Point(556, 38);
+            this.lblCreatedBy.Location = new System.Drawing.Point(551, 38);
             this.lblCreatedBy.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblCreatedBy.Name = "lblCreatedBy";
-            this.lblCreatedBy.Size = new System.Drawing.Size(32, 15);
+            this.lblCreatedBy.Size = new System.Drawing.Size(37, 13);
             this.lblCreatedBy.TabIndex = 15;
             this.lblCreatedBy.Text = "?????";
             // 
             // lblPaymentDate
             // 
             this.lblPaymentDate.AutoSize = true;
-            this.lblPaymentDate.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
-            this.lblPaymentDate.Location = new System.Drawing.Point(393, 38);
+            this.lblPaymentDate.Location = new System.Drawing.Point(384, 38);
             this.lblPaymentDate.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPaymentDate.Name = "lblPaymentDate";
-            this.lblPaymentDate.Size = new System.Drawing.Size(32, 15);
+            this.lblPaymentDate.Size = new System.Drawing.Size(37, 13);
             this.lblPaymentDate.TabIndex = 14;
             this.lblPaymentDate.Text = "?????";
             // 
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
             this.label5.Location = new System.Drawing.Point(299, 38);
             this.label5.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(85, 15);
+            this.label5.Size = new System.Drawing.Size(77, 13);
             this.label5.TabIndex = 13;
             this.label5.Text = "Payment Date:";
             // 
             // lblPaymentAmount
             // 
             this.lblPaymentAmount.AutoSize = true;
-            this.lblPaymentAmount.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
-            this.lblPaymentAmount.Location = new System.Drawing.Point(245, 38);
+            this.lblPaymentAmount.Location = new System.Drawing.Point(238, 38);
             this.lblPaymentAmount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPaymentAmount.Name = "lblPaymentAmount";
-            this.lblPaymentAmount.Size = new System.Drawing.Size(32, 15);
+            this.lblPaymentAmount.Size = new System.Drawing.Size(37, 13);
             this.lblPaymentAmount.TabIndex = 11;
             this.lblPaymentAmount.Text = "?????";
             // 
             // lblPaymentID
             // 
             this.lblPaymentID.AutoSize = true;
-            this.lblPaymentID.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
-            this.lblPaymentID.Location = new System.Drawing.Point(92, 38);
+            this.lblPaymentID.Location = new System.Drawing.Point(81, 38);
             this.lblPaymentID.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblPaymentID.Name = "lblPaymentID";
-            this.lblPaymentID.Size = new System.Drawing.Size(32, 15);
+            this.lblPaymentID.Size = new System.Drawing.Size(37, 13);
             this.lblPaymentID.TabIndex = 8;
             this.lblPaymentID.Text = "?????";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
             this.label3.Location = new System.Drawing.Point(481, 38);
             this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(66, 15);
+            this.label3.Size = new System.Drawing.Size(62, 13);
             this.label3.TabIndex = 2;
             this.label3.Text = "Created By:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
             this.label2.Location = new System.Drawing.Point(138, 38);
             this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(104, 15);
+            this.label2.Size = new System.Drawing.Size(90, 13);
             this.label2.TabIndex = 1;
             this.label2.Text = "Payment Amount:";
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 9F, System.Drawing.FontStyle.Bold);
             this.label1.Location = new System.Drawing.Point(9, 38);
             this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(73, 15);
+            this.label1.Size = new System.Drawing.Size(65, 13);
             this.label1.TabIndex = 0;
             this.label1.Text = "Payment ID:";
             // 
             // ucEnrollmentInfo1
             // 
-            this.ucEnrollmentInfo1.Location = new System.Drawing.Point(12, 53);
+            this.ucEnrollmentInfo1.Location = new System.Drawing.Point(10, 53);
             this.ucEnrollmentInfo1.Name = "ucEnrollmentInfo1";
             this.ucEnrollmentInfo1.Size = new System.Drawing.Size(625, 270);
             this.ucEnrollmentInfo1.TabIndex = 45;
             // 
             // frmPaymentDetails
             // 
+            this.AcceptButton = this.btnClose;
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.CancelButton = this.btnClose;
             this.ClientSize = new System.Drawing.Size(643, 450);
             this.Controls.Add(this.gbPaymentInfo);
             this.Controls.Add(this.ucEnrollmentInfo1);
             this.Controls.Add(this.btnClose);
             this.Controls.Add(this.lblTitle);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.MaximizeBox = false;
             this.Name = "frmPaymentDetails";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
             this.Text = "Payment Details";
             this.Load += new System.EventHandler(this.frmPaymentDetails_Load);
             this.gbPaymentInfo.ResumeLayout(false);
             this.gbPaymentInfo.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 

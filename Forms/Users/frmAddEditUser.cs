@@ -102,34 +102,6 @@ namespace Training_Center_Management_System
             }
         }
 
-        private void btnNext_Click(object sender, EventArgs e)
-        {
-            if (_Mode == enMode.Update)
-            {
-                tbLoginInfo.Enabled = true;
-                tabControl1.SelectedTab = tbLoginInfo;
-                return;
-            }
-            if (ucPersonInfoWithFilter1.PersonID != -1)
-            {
-                if (clsUser.IsUserExistByPersonID(ucPersonInfoWithFilter1.PersonID))
-                {
-                    MessageBox.Show("Selected Person already is a user, choose another one.", "Select another Person",
-                        MessageBoxButtons.OK, MessageBoxIcon.Error);
-                }
-                else
-                {
-                    btnSave.Enabled = true;
-                    tbLoginInfo.Enabled = true;
-                    tabControl1.SelectedTab = tbLoginInfo;
-                }
-            }
-            else
-            {
-                MessageBox.Show("Please Select a Person", "Select a Person", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-        }
-
         private void btnSave_Click(object sender, EventArgs e)
         {
             if (!this.ValidateChildren())
@@ -239,6 +211,35 @@ namespace Training_Center_Management_System
                         errorProvider1.SetError(txtUserName, null);
                     }
                 }
+            }
+        }
+
+        private void btnNext_Click_1(object sender, EventArgs e)
+        {
+
+            if (_Mode == enMode.Update)
+            {
+                tbLoginInfo.Enabled = true;
+                tabControl1.SelectedTab = tbLoginInfo;
+                return;
+            }
+            if (ucPersonInfoWithFilter1.PersonID != -1)
+            {
+                if (clsUser.IsUserExistByPersonID(ucPersonInfoWithFilter1.PersonID))
+                {
+                    MessageBox.Show("Selected Person already is a user, choose another one.", "Select another Person",
+                        MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
+                else
+                {
+                    btnSave.Enabled = true;
+                    tbLoginInfo.Enabled = true;
+                    tabControl1.SelectedTab = tbLoginInfo;
+                }
+            }
+            else
+            {
+                MessageBox.Show("Please Select a Person", "Select a Person", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }

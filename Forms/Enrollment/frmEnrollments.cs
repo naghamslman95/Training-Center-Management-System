@@ -33,7 +33,7 @@ namespace Training_Center_Management_System
             dgvEnrollments.Columns["EnrollmentStatus"].Visible = false;
             dgvEnrollments.Columns["Status"].DisplayIndex = dgvEnrollments.Columns["EnrollmentStatus"].DisplayIndex;
             dgvEnrollments.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
-            dgvEnrollments.Columns["CreatedBy"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            dgvEnrollments.Columns["Title"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
             _UpdateRecordCount();
             cbFilter.Text = "None";

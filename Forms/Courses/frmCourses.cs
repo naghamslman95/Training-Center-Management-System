@@ -27,7 +27,7 @@ namespace Training_Center_Management_System
             DTCourses = clsCourse.GetAllCourses();
             dgvCourses.DataSource = DTCourses;
             dgvCourses.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
-            dgvCourses.Columns["CreatedBy"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            dgvCourses.Columns["Title"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
             _UpdateRecordCount();
             cbFilter.Text = "None";

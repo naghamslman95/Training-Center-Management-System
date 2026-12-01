@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             this.components = new System.ComponentModel.Container();
-            this.ucPersonInfo1 = new Training_Center_Management_System.ucPersonInfo();
             this.gbFilter = new System.Windows.Forms.GroupBox();
             this.btnAdd = new System.Windows.Forms.Button();
             this.btnSearch = new System.Windows.Forms.Button();
@@ -37,16 +36,10 @@
             this.cbFilter = new System.Windows.Forms.ComboBox();
             this.label1 = new System.Windows.Forms.Label();
             this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
+            this.ucPersonInfo1 = new Training_Center_Management_System.ucPersonInfo();
             this.gbFilter.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
-            // 
-            // ucPersonInfo1
-            // 
-            this.ucPersonInfo1.Location = new System.Drawing.Point(1, 94);
-            this.ucPersonInfo1.Name = "ucPersonInfo1";
-            this.ucPersonInfo1.Size = new System.Drawing.Size(625, 237);
-            this.ucPersonInfo1.TabIndex = 0;
             // 
             // gbFilter
             // 
@@ -55,7 +48,6 @@
             this.gbFilter.Controls.Add(this.txtFilter);
             this.gbFilter.Controls.Add(this.cbFilter);
             this.gbFilter.Controls.Add(this.label1);
-            this.gbFilter.Font = new System.Drawing.Font("Segoe UI", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.gbFilter.Location = new System.Drawing.Point(3, 3);
             this.gbFilter.Name = "gbFilter";
             this.gbFilter.Size = new System.Drawing.Size(615, 88);
@@ -87,7 +79,7 @@
             // 
             this.txtFilter.Location = new System.Drawing.Point(248, 36);
             this.txtFilter.Name = "txtFilter";
-            this.txtFilter.Size = new System.Drawing.Size(200, 23);
+            this.txtFilter.Size = new System.Drawing.Size(200, 20);
             this.txtFilter.TabIndex = 2;
             this.txtFilter.KeyPress += new System.Windows.Forms.KeyPressEventHandler(this.txtFilter_KeyPress);
             this.txtFilter.Validating += new System.ComponentModel.CancelEventHandler(this.txtFilter_Validating);
@@ -100,23 +92,29 @@
             "National No"});
             this.cbFilter.Location = new System.Drawing.Point(81, 36);
             this.cbFilter.Name = "cbFilter";
-            this.cbFilter.Size = new System.Drawing.Size(147, 23);
+            this.cbFilter.Size = new System.Drawing.Size(147, 21);
             this.cbFilter.TabIndex = 1;
             this.cbFilter.SelectedIndexChanged += new System.EventHandler(this.cbFilter_SelectedIndexChanged);
             // 
             // label1
             // 
             this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI Semibold", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.label1.Location = new System.Drawing.Point(15, 40);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(56, 17);
+            this.label1.Size = new System.Drawing.Size(45, 13);
             this.label1.TabIndex = 0;
             this.label1.Text = "Find By:";
             // 
             // errorProvider1
             // 
             this.errorProvider1.ContainerControl = this;
+            // 
+            // ucPersonInfo1
+            // 
+            this.ucPersonInfo1.Location = new System.Drawing.Point(1, 94);
+            this.ucPersonInfo1.Name = "ucPersonInfo1";
+            this.ucPersonInfo1.Size = new System.Drawing.Size(625, 224);
+            this.ucPersonInfo1.TabIndex = 0;
             // 
             // ucPersonInfoWithFilter
             // 
@@ -125,7 +123,7 @@
             this.Controls.Add(this.gbFilter);
             this.Controls.Add(this.ucPersonInfo1);
             this.Name = "ucPersonInfoWithFilter";
-            this.Size = new System.Drawing.Size(625, 331);
+            this.Size = new System.Drawing.Size(625, 317);
             this.Load += new System.EventHandler(this.ucPersonInfoWithFilter_Load);
             this.gbFilter.ResumeLayout(false);
             this.gbFilter.PerformLayout();

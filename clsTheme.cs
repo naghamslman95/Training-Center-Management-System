@@ -21,6 +21,25 @@ namespace Training_Center_Management_System
         public static readonly Font MainFont = new Font("Segoe UI", 9, FontStyle.Regular);
         public static readonly Font TitleFont = new Font("Segoe UI", 16, FontStyle.Bold);
         public static readonly Font ButtonFont = new Font("Segoe UI", 9, FontStyle.Bold);
+        public static readonly Color DisabledBack = Color.FromArgb(213, 220, 220);
+
+        private static readonly Dictionary<Button, Color> _enabledColors = new Dictionary<Button, Color>();
+
+        private static void _Button_EnabledChanged(object sender, EventArgs e)
+        {
+            Button btn = (Button)sender;
+
+            if (!btn.Enabled)
+            {
+                _enabledColors[btn] = btn.BackColor;
+                btn.BackColor = DisabledBack;
+            }
+            else if (_enabledColors.TryGetValue(btn, out Color original))
+            {
+                btn.BackColor = original;
+                _enabledColors.Remove(btn);
+            }
+        }
 
         public static readonly Color MenuHover = ColorTranslator.FromHtml("#008B8B");
         public static void ApplyTheme(Form frm)
@@ -41,6 +60,8 @@ namespace Training_Center_Management_System
                     ctrl.BackColor = clsTheme.Primary;
                     ctrl.ForeColor = Color.White;
                     ctrl.Font = ButtonFont;
+                    ctrl.EnabledChanged += _Button_EnabledChanged;
+                    if (!ctrl.Enabled) _Button_EnabledChanged(ctrl, EventArgs.Empty);
                 }
                 else if (ctrl is Label && ctrl.Name == "lblTitle")
                 {

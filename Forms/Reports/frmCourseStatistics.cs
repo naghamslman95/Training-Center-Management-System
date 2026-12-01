@@ -56,5 +56,7 @@ namespace Training_Center_Management_System
             if (_Course != null)
                 _FillCourseStatics(_Course);
         }
+
+
     }
 }

@@ -30,7 +30,7 @@ namespace Training_Center_Management_System
             dgvStudents.Columns["StatusText"].HeaderText = "Status";
             dgvStudents.Columns["StatusText"].DisplayIndex = dgvStudents.Columns["Status"].DisplayIndex;
             dgvStudents.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
-            dgvStudents.Columns["CreatedBy"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
+            dgvStudents.Columns["FullName"].AutoSizeMode = DataGridViewAutoSizeColumnMode.Fill;
 
             _UpdateRecordCount();
             cbFilter.Text = "None";

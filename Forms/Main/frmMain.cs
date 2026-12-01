@@ -12,6 +12,7 @@ namespace Training_Center_Management_System
             InitializeComponent();
             clsTheme.ApplyTheme(this);
             ApplyThemeOnMenuStrip();
+            ApplyMenuPadding();
             this.DoubleBuffered = true;
         }
         private void ApplyThemeOnMenuStrip()
@@ -22,7 +23,6 @@ namespace Training_Center_Management_System
             foreach (ToolStripItem item in menuStrip1.Items)
                 _ApplyToMenuItem(item, clsTheme.MenuFont);
         }
-
         private void _ApplyToMenuItem(ToolStripItem item, Font font)
         {
             item.BackColor = clsTheme.Primary;
@@ -33,6 +33,14 @@ namespace Training_Center_Management_System
             {
                 foreach (ToolStripItem subItem in menuItem.DropDownItems)
                     _ApplyToMenuItem(subItem, clsTheme.MainFont);
+            }
+        }
+
+        private void ApplyMenuPadding()
+        {
+            foreach (ToolStripMenuItem item in menuStrip1.Items)
+            {
+                item.Padding = new Padding(9, 11, 9, 11);
             }
         }
         private void monthlyReportToolStripMenuItem_Click(object sender, EventArgs e)
@@ -152,11 +160,6 @@ namespace Training_Center_Management_System
         {
             frmChangePassword frm = new frmChangePassword();
             frm.ShowDialog();
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }
