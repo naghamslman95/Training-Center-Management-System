@@ -29,8 +29,8 @@ namespace Training_Center_Management_System
             lblCancelled.Text = clsEnrollment.GetEnrollmentStatusCountPerMonth(Start, NextMonthStart, clsEnrollment.enEnrollmentStatus.Cancelled).ToString();
             lblCompleted.Text = clsEnrollment.GetEnrollmentStatusCountPerMonth(Start, NextMonthStart, clsEnrollment.enEnrollmentStatus.Completed).ToString();
 
-            lblCollectedRevenue.Text = clsPayment.GetCollectedRevenuePerMonth(Start, NextMonthStart).ToString();
-            lblOutstanding.Text = clsEnrollment.GetOutstandingPerMonth(Start, NextMonthStart).ToString();
+            lblCollectedRevenue.Text = clsPayment.GetCollectedRevenuePerMonth(Start, NextMonthStart).ToString("N2");
+            lblOutstanding.Text = clsEnrollment.GetOutstandingPerMonth(Start, NextMonthStart).ToString("N2");
         }
 
         private void btnClose_Click(object sender, EventArgs e)

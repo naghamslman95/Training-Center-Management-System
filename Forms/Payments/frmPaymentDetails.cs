@@ -36,7 +36,7 @@ namespace Training_Center_Management_System
         private void FillPaymentInfo(clsPayment Payment)
         {
             lblPaymentID.Text = Payment.PaymentID.ToString();
-            lblPaymentAmount.Text = Payment.PaymentAmount.ToString();
+            lblPaymentAmount.Text = Payment.PaymentAmount.ToString("N2");
             lblPaymentDate.Text = Payment.PaymentDate.ToShortDateString();
             lblCreatedBy.Text = Payment.CreatedByUserInfo.UserName;
         }

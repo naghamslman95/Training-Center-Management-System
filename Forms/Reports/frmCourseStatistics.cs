@@ -32,7 +32,7 @@ namespace Training_Center_Management_System
             lblTotalEnrollments.Text = clsEnrollment.GetCourseEnrollments(Course.CourseID).ToString();
             lblActiveEnrollments.Text = clsEnrollment.GetCourseEnrollmentStatusCount(Course.CourseID, clsEnrollment.enEnrollmentStatus.Active).ToString();
             lblAvailableSeats.Text = (Course.TotalSeats - clsEnrollment.ActiveEnrollmentsPerCourse(Course.CourseID)).ToString();
-            lblRevenue.Text = clsPayment.GetTotalPaidByCourseID(Course.CourseID).ToString();
+            lblRevenue.Text = clsPayment.GetTotalPaidByCourseID(Course.CourseID).ToString("N2");
 
             double Cancelled = clsEnrollment.GetCourseEnrollmentStatusCount(Course.CourseID, clsEnrollment.enEnrollmentStatus.Cancelled);
             double Completed = clsEnrollment.GetCourseEnrollmentStatusCount(Course.CourseID, clsEnrollment.enEnrollmentStatus.Completed);

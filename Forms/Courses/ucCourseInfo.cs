@@ -42,7 +42,7 @@ namespace Training_Center_Management_System
             lblCourseTitle.Text = Course.Title;
             lblInstructor.Text = Course.InstructorInfo.PersonInfo.FullName;
             lblDuration.Text = Course.Duration.ToString();
-            lblPrice.Text = Course.Price.ToString();
+            lblPrice.Text = Course.Price.ToString("N2");
             lblTotalSeats.Text = Course.TotalSeats.ToString();
             lblAvailableSeats.Text = (Course.TotalSeats - clsEnrollment.ActiveEnrollmentsPerCourse(Course.CourseID)).ToString();
             lblCreatedBy.Text = Course.CreatedByUserInfo.UserName;

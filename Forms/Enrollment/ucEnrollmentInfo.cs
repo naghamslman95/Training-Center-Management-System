@@ -43,8 +43,8 @@ namespace Training_Center_Management_System
             lblCourse.Text = Enrollment.CourseInfo.Title;
             lblStudent.Text = Enrollment.StudentInfo.PersonInfo.FullName;
             lblEnrollmentDate.Text = Enrollment.EnrollmentDate.ToShortDateString();
-            lblTotalPrice.Text = Enrollment.TotalPrice.ToString();
-            lblPaidAmount.Text = clsPayment.GetTotalPaidByEnrollmentID(Enrollment.EnrollmentID).ToString();
+            lblTotalPrice.Text = Enrollment.TotalPrice.ToString("N2");
+            lblPaidAmount.Text = clsPayment.GetTotalPaidByEnrollmentID(Enrollment.EnrollmentID).ToString("N2");
             lblEnrollmentStatus.Text = Enrollment.EnrollmentStatus.ToString();
             lblCreatedBy.Text = Enrollment.CreatedByUserInfo.UserName;
         }
