@@ -241,13 +241,13 @@
             // 
             // lblAddStudent
             // 
-            this.lblAddStudent.AutoSize = true;
-            this.lblAddStudent.Location = new System.Drawing.Point(489, 327);
+            this.lblAddStudent.Location = new System.Drawing.Point(481, 314);
             this.lblAddStudent.Name = "lblAddStudent";
-            this.lblAddStudent.Size = new System.Drawing.Size(91, 13);
+            this.lblAddStudent.Size = new System.Drawing.Size(122, 28);
             this.lblAddStudent.TabIndex = 46;
             this.lblAddStudent.TabStop = true;
             this.lblAddStudent.Text = "Add New Student";
+            this.lblAddStudent.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblAddStudent.Visible = false;
             this.lblAddStudent.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lblAddStudent_LinkClicked);
             // 
@@ -284,7 +284,6 @@
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.nudPaidAmount)).EndInit();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 

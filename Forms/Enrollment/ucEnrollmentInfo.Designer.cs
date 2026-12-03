@@ -81,10 +81,9 @@
             // 
             // lblStudentDetails
             // 
-            this.lblStudentDetails.AutoSize = true;
-            this.lblStudentDetails.Location = new System.Drawing.Point(17, 221);
+            this.lblStudentDetails.Location = new System.Drawing.Point(17, 207);
             this.lblStudentDetails.Name = "lblStudentDetails";
-            this.lblStudentDetails.Size = new System.Drawing.Size(109, 13);
+            this.lblStudentDetails.Size = new System.Drawing.Size(132, 28);
             this.lblStudentDetails.TabIndex = 2;
             this.lblStudentDetails.TabStop = true;
             this.lblStudentDetails.Text = "Show Student Details";
@@ -92,10 +91,9 @@
             // 
             // lblCourseDetails
             // 
-            this.lblCourseDetails.AutoSize = true;
-            this.lblCourseDetails.Location = new System.Drawing.Point(17, 177);
+            this.lblCourseDetails.Location = new System.Drawing.Point(17, 167);
             this.lblCourseDetails.Name = "lblCourseDetails";
-            this.lblCourseDetails.Size = new System.Drawing.Size(105, 13);
+            this.lblCourseDetails.Size = new System.Drawing.Size(132, 28);
             this.lblCourseDetails.TabIndex = 1;
             this.lblCourseDetails.TabStop = true;
             this.lblCourseDetails.Text = "Show Course Details";

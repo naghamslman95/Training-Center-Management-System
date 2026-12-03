@@ -39,7 +39,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.dgvEnrollments = new System.Windows.Forms.DataGridView();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.addNewInstructorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addNewEnrollmentToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -158,7 +158,7 @@
             // contextMenuStrip1
             // 
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.addNewInstructorToolStripMenuItem,
+            this.addNewEnrollmentToolStripMenuItem,
             this.toolStripSeparator2,
             this.showDetailsToolStripMenuItem,
             this.editToolStripMenuItem,
@@ -169,15 +169,15 @@
             this.toolStripSeparator3,
             this.addPaymentToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(185, 176);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(185, 198);
             this.contextMenuStrip1.Opening += new System.ComponentModel.CancelEventHandler(this.contextMenuStrip1_Opening);
             // 
-            // addNewInstructorToolStripMenuItem
+            // addNewEnrollmentToolStripMenuItem
             // 
-            this.addNewInstructorToolStripMenuItem.Name = "addNewInstructorToolStripMenuItem";
-            this.addNewInstructorToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
-            this.addNewInstructorToolStripMenuItem.Text = "Add New Enrollment";
-            this.addNewInstructorToolStripMenuItem.Click += new System.EventHandler(this.addNewToolStripMenuItem_Click);
+            this.addNewEnrollmentToolStripMenuItem.Name = "addNewEnrollmentToolStripMenuItem";
+            this.addNewEnrollmentToolStripMenuItem.Size = new System.Drawing.Size(184, 22);
+            this.addNewEnrollmentToolStripMenuItem.Text = "Add New Enrollment";
+            this.addNewEnrollmentToolStripMenuItem.Click += new System.EventHandler(this.addNewToolStripMenuItem_Click);
             // 
             // toolStripSeparator2
             // 
@@ -297,7 +297,7 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.DataGridView dgvEnrollments;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem addNewInstructorToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addNewEnrollmentToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
         private System.Windows.Forms.ToolStripMenuItem showDetailsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem editToolStripMenuItem;

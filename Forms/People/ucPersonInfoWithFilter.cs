@@ -2,6 +2,7 @@
 using System.ComponentModel;
 using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -49,8 +50,19 @@ namespace Training_Center_Management_System
         public ucPersonInfoWithFilter()
         {
             InitializeComponent();
+            _ApplyTheme();
         }
-
+        private void _ApplyTheme()
+        {
+            btnAdd.Image = Properties.Resources.icoPlus;
+            btnAdd.ImageAlign = ContentAlignment.MiddleCenter;
+            btnAdd.TextAlign = ContentAlignment.MiddleCenter;
+            btnAdd.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnSearch.Image = Properties.Resources.icoSearch;
+            btnSearch.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSearch.TextAlign = ContentAlignment.MiddleCenter;
+            btnSearch.TextImageRelation = TextImageRelation.ImageBeforeText;
+        }
         private bool _SearchNow()
         {
             if (cbFilter.SelectedIndex == 0)

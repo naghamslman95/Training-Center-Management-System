@@ -13,6 +13,7 @@ namespace Training_Center_Management_System
             clsTheme.ApplyTheme(this);
             ApplyThemeOnMenuStrip();
             ApplyMenuPadding();
+            AddIconsToMenu();
             this.DoubleBuffered = true;
         }
         private void ApplyThemeOnMenuStrip()
@@ -35,13 +36,30 @@ namespace Training_Center_Management_System
                     _ApplyToMenuItem(subItem, clsTheme.MainFont);
             }
         }
-
         private void ApplyMenuPadding()
         {
             foreach (ToolStripMenuItem item in menuStrip1.Items)
             {
                 item.Padding = new Padding(9, 11, 9, 11);
             }
+        }
+        private void AddIconsToMenu()
+        {
+            peopleToolStripMenuItem.Image = Properties.Resources.icoPeople;
+            usersToolStripMenuItem.Image = Properties.Resources.icoUsers;
+            studentsToolStripMenuItem.Image = Properties.Resources.icoStudents;
+            instructorsToolStripMenuItem.Image = Properties.Resources.icoInstructors;
+            coursesToolStripMenuItem.Image = Properties.Resources.icoCourses;
+            enrollmentsToolStripMenuItem.Image = Properties.Resources.icoEnrollment;
+            paymentsToolStripMenuItem.Image = Properties.Resources.icoPayments;
+            reportsToolStripMenuItem.Image = Properties.Resources.icoReports;
+            accountSettingsToolStripMenuItem.Image = Properties.Resources.icoSettings;
+            monthlyReportToolStripMenuItem.Image = Properties.Resources.icoMonthlyReport;
+            courseStatisticsToolStripMenuItem.Image = Properties.Resources.icoCourseStatistics;
+            instructorReportToolStripMenuItem.Image = Properties.Resources.icoInstructors;
+            currentUserInfoToolStripMenuItem.Image = Properties.Resources.icoInfo;
+            changePasswordToolStripMenuItem.Image = Properties.Resources.icoPasswordUser;
+            logoutToolStripMenuItem.Image = Properties.Resources.icoLogout;
         }
         private void monthlyReportToolStripMenuItem_Click(object sender, EventArgs e)
         {

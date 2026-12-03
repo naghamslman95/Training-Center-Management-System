@@ -1,5 +1,6 @@
 ﻿using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -19,6 +20,10 @@ namespace Training_Center_Management_System
         public ucPersonInfo()
         {
             InitializeComponent();
+            lblEditPersonInfo.Image = new Bitmap(Properties.Resources.icoEdit_Colored, new Size(16, 16));
+            lblEditPersonInfo.ImageAlign = ContentAlignment.MiddleLeft;
+            lblEditPersonInfo.TextAlign = ContentAlignment.MiddleLeft;
+            lblEditPersonInfo.Padding = new Padding(20, 0, 0, 0);
         }
         public bool LoadPersonInfo(int PersonID)
         {

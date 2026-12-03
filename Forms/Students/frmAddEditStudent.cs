@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -16,18 +17,28 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
-            clsTheme.ApplyTheme(this);
-            btnSave.BackColor = clsTheme.Accent;
+            _ApplyTheme();
         }
         public frmAddEditStudent(int StudentID)
         {
             InitializeComponent();
             _StudentID = StudentID;
             _Mode = enMode.Update;
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSave.BackColor = clsTheme.Accent;
+            btnSave.Image = Properties.Resources.icoSave;
+            btnSave.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
-
         private void _ResetDefaultValues()
         {
             if (_Mode == enMode.AddNew)

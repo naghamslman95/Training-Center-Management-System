@@ -2,6 +2,7 @@
 using System.Data;
 using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -21,8 +22,17 @@ namespace Training_Center_Management_System
             InitializeComponent();
             ucPersonInfoWithFilter1.DataBack += PersonSelected;
             ucPersonInfoWithFilter1.ShowAddPerson = false;
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSelect.BackColor = clsTheme.Accent;
+            btnSelect.Image = Properties.Resources.icoSelect;
+            btnSelect.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSelect.TextAlign = ContentAlignment.MiddleCenter;
+            btnSelect.TextImageRelation = TextImageRelation.ImageBeforeText;
+           
         }
         private void _RefreshEnrollmentsList()
         {

@@ -2,6 +2,7 @@
 using System.ComponentModel;
 using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -10,10 +11,21 @@ namespace Training_Center_Management_System
         public frmChangePassword()
         {
             InitializeComponent();
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSave.BackColor = clsTheme.Accent;
+            btnSave.Image = Properties.Resources.icoSave;
+            btnSave.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
-
         private void _ValidateEmptyTextBox(object sender, CancelEventArgs e)
         {
             TextBox Temp = ((TextBox)sender);

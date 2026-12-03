@@ -2,7 +2,7 @@
 using System.ComponentModel;
 using System.Windows.Forms;
 using TrainingCenter_Business;
-
+using System.Drawing;
 namespace Training_Center_Management_System
 {
     public partial class frmAddEditPerson : Form
@@ -16,18 +16,28 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
-            clsTheme.ApplyTheme(this);
-            btnSave.BackColor = clsTheme.Accent;
+            _ApplyTheme();
         }
         public frmAddEditPerson(int PersonID)
         {
             InitializeComponent();
             _Mode = enMode.Update;
             _PersonID = PersonID;
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSave.BackColor = clsTheme.Accent;
+            btnSave.Image = Properties.Resources.icoSave;
+            btnSave.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
-
         private void _LoadData()
         {
             _Person = clsPerson.Find(_PersonID);

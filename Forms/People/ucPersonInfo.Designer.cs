@@ -67,13 +67,13 @@
             // 
             // lblEditPersonInfo
             // 
-            this.lblEditPersonInfo.AutoSize = true;
-            this.lblEditPersonInfo.Location = new System.Drawing.Point(296, 180);
+            this.lblEditPersonInfo.Location = new System.Drawing.Point(296, 169);
             this.lblEditPersonInfo.Name = "lblEditPersonInfo";
-            this.lblEditPersonInfo.Size = new System.Drawing.Size(82, 13);
+            this.lblEditPersonInfo.Size = new System.Drawing.Size(115, 28);
             this.lblEditPersonInfo.TabIndex = 17;
             this.lblEditPersonInfo.TabStop = true;
             this.lblEditPersonInfo.Text = "Edit Person Info";
+            this.lblEditPersonInfo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             this.lblEditPersonInfo.LinkClicked += new System.Windows.Forms.LinkLabelLinkClickedEventHandler(this.lblEditPersonInfo_LinkClicked);
             // 
             // lblPhone

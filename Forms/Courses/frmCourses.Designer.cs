@@ -39,7 +39,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.dgvCourses = new System.Windows.Forms.DataGridView();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.addNewInstructorToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.addNewCourseToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.toolStripSeparator2 = new System.Windows.Forms.ToolStripSeparator();
             this.showDetailsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.editToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
@@ -156,7 +156,7 @@
             // contextMenuStrip1
             // 
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.addNewInstructorToolStripMenuItem,
+            this.addNewCourseToolStripMenuItem,
             this.toolStripSeparator2,
             this.showDetailsToolStripMenuItem,
             this.editToolStripMenuItem,
@@ -164,50 +164,50 @@
             this.toolStripSeparator1,
             this.ShowEnrollmentsToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(170, 126);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(181, 148);
             // 
-            // addNewInstructorToolStripMenuItem
+            // addNewCourseToolStripMenuItem
             // 
-            this.addNewInstructorToolStripMenuItem.Name = "addNewInstructorToolStripMenuItem";
-            this.addNewInstructorToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
-            this.addNewInstructorToolStripMenuItem.Text = "Add New Course";
-            this.addNewInstructorToolStripMenuItem.Click += new System.EventHandler(this.addNewInstructorToolStripMenuItem_Click);
+            this.addNewCourseToolStripMenuItem.Name = "addNewCourseToolStripMenuItem";
+            this.addNewCourseToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.addNewCourseToolStripMenuItem.Text = "Add New Course";
+            this.addNewCourseToolStripMenuItem.Click += new System.EventHandler(this.addNewInstructorToolStripMenuItem_Click);
             // 
             // toolStripSeparator2
             // 
             this.toolStripSeparator2.Name = "toolStripSeparator2";
-            this.toolStripSeparator2.Size = new System.Drawing.Size(166, 6);
+            this.toolStripSeparator2.Size = new System.Drawing.Size(177, 6);
             // 
             // showDetailsToolStripMenuItem
             // 
             this.showDetailsToolStripMenuItem.Name = "showDetailsToolStripMenuItem";
-            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.showDetailsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.showDetailsToolStripMenuItem.Text = "Show Details";
             this.showDetailsToolStripMenuItem.Click += new System.EventHandler(this.showDetailsToolStripMenuItem_Click);
             // 
             // editToolStripMenuItem
             // 
             this.editToolStripMenuItem.Name = "editToolStripMenuItem";
-            this.editToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.editToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.editToolStripMenuItem.Text = "Edit";
             this.editToolStripMenuItem.Click += new System.EventHandler(this.editToolStripMenuItem_Click);
             // 
             // deleteToolStripMenuItem
             // 
             this.deleteToolStripMenuItem.Name = "deleteToolStripMenuItem";
-            this.deleteToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.deleteToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.deleteToolStripMenuItem.Text = "Delete";
             this.deleteToolStripMenuItem.Click += new System.EventHandler(this.deleteToolStripMenuItem_Click);
             // 
             // toolStripSeparator1
             // 
             this.toolStripSeparator1.Name = "toolStripSeparator1";
-            this.toolStripSeparator1.Size = new System.Drawing.Size(166, 6);
+            this.toolStripSeparator1.Size = new System.Drawing.Size(177, 6);
             // 
             // ShowEnrollmentsToolStripMenuItem
             // 
             this.ShowEnrollmentsToolStripMenuItem.Name = "ShowEnrollmentsToolStripMenuItem";
-            this.ShowEnrollmentsToolStripMenuItem.Size = new System.Drawing.Size(169, 22);
+            this.ShowEnrollmentsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.ShowEnrollmentsToolStripMenuItem.Text = "Show Enrollments";
             this.ShowEnrollmentsToolStripMenuItem.Click += new System.EventHandler(this.ShowEnrollmentsToolStripMenuItem_Click);
             // 
@@ -258,7 +258,7 @@
         private System.Windows.Forms.DataGridView dgvCourses;
         private System.Windows.Forms.Label lblTitle;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem addNewInstructorToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem addNewCourseToolStripMenuItem;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator2;
         private System.Windows.Forms.ToolStripMenuItem showDetailsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem editToolStripMenuItem;

@@ -1,5 +1,6 @@
 ﻿using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -18,6 +19,15 @@ namespace Training_Center_Management_System
         public ucEnrollmentInfo()
         {
             InitializeComponent();
+            lblCourseDetails.Image = new Bitmap( Properties.Resources.icoCourses_Colored, new Size (16, 16));
+            lblCourseDetails.ImageAlign = ContentAlignment.MiddleLeft;
+            lblCourseDetails.TextAlign = ContentAlignment.MiddleLeft;
+            lblCourseDetails.Padding = new Padding(20, 0, 0, 0);
+
+            lblStudentDetails.Image = new Bitmap (Properties.Resources.icoPerson_Colored, new Size(16, 16));
+            lblStudentDetails.ImageAlign = ContentAlignment.MiddleLeft;
+            lblStudentDetails.TextAlign = ContentAlignment.MiddleLeft;
+            lblStudentDetails.Padding = new Padding(20, 0, 0, 0);
         }
         public bool LoadEnrollmentInfo(int EnrollmentID)
         {

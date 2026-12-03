@@ -3,6 +3,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Globalization;
 using System.Windows.Forms;
+using System.Drawing;
 using TrainingCenter_Business;
 
 namespace Training_Center_Management_System
@@ -22,6 +23,17 @@ namespace Training_Center_Management_System
             InitializeComponent();
             clsTheme.ApplyTheme(this);
             btnAdd.BackColor = clsTheme.Accent;
+            btnAdd.Image = Properties.Resources.icoPlus;
+            btnAdd.ImageAlign = ContentAlignment.MiddleCenter;
+            btnAdd.TextAlign = ContentAlignment.MiddleCenter;
+            btnAdd.TextImageRelation = TextImageRelation.ImageBeforeText;
+            addNewEnrollmentToolStripMenuItem.Image = Properties.Resources.icoPlus_Colored;
+            showDetailsToolStripMenuItem.Image = Properties.Resources.icoInfo_Colored;
+            deleteToolStripMenuItem.Image = Properties.Resources.icoDelete_Colored;
+            editToolStripMenuItem.Image = Properties.Resources.icoEdit_Colored;
+            cancelToolStripMenuItem.Image = Properties.Resources.icoCancel_Colored;
+            setCompleteToolStripMenuItem.Image = Properties.Resources.icoComplete_Colored;
+            addPaymentToolStripMenuItem.Image = Properties.Resources.icoAddPayment_Colored;
         }
 
         private void _RefreshEnrollmentsList()

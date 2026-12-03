@@ -118,32 +118,104 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="logo..." type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\logo....png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoAddPayment_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cash-banknote-plus_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logo1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\logo.1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoCancel_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cancel_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logo.." type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\logo...png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoClose" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\x (1)_result_2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logo." type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\logo..png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoComplete_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\complete_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="background" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\background.jpeg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoCourses" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\book-2 (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="logo...." type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\logo.....png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoCourseStatistics" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\icoCourse_White_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="teal" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\teal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoCourses_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\books_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="backgroundTeal" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\backgroundTeal.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoDelete_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trash_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="backgroundTeal1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\backgroundTeal1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="icoEdit_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\edit_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoEnrollment" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\clipboard-text (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoEnrollments_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\clipboard-text_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoEye" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eye_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoInfo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\info-circle (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoInfo_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\info-circle_result_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoInstructors" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chalkboard-teacher (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoLogin" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\login_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoLogout" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\logout_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoMonthlyReport" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\calendar-month (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPasswordUser" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\password-user (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPassword_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\password_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPayments" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\cash-coin (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPeople" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\friends_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPerson_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\user_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPlus" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\plus (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoPlus_Colored" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\plus_result_result_2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoReports" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\report-analytics (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoSave" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\device-floppy (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoSearch" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\search_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoSelect" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\pointer_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoSettings" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\settings (1)_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoStudents" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\school_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="icoUsers" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\users_result.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="logoIcon" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\favicon.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="logo_transparent" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\logo_transparent.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>

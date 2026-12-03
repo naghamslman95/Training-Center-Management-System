@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Windows.Forms;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -10,9 +11,16 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _InstructorID = instructorID;
-            clsTheme.ApplyTheme(this);
+            _ApplyTheme();
         }
-
+        private void _ApplyTheme()
+        {
+            clsTheme.ApplyTheme(this);
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
+        }
         private void frmInstructorDetails_Load(object sender, EventArgs e)
         {
             if (!ucInstructorInfo1.LoadInstructorInfo(_InstructorID))

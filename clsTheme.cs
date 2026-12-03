@@ -44,6 +44,7 @@ namespace Training_Center_Management_System
         public static readonly Color MenuHover = ColorTranslator.FromHtml("#008B8B");
         public static void ApplyTheme(Form frm)
         {
+            frm.Icon = Properties.Resources.logoIcon;
             frm.BackColor = clsTheme.Background;
             frm.Font = clsTheme.MainFont;
             frm.ForeColor = clsTheme.TextColor;

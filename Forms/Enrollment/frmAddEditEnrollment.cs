@@ -3,7 +3,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Windows.Forms;
 using TrainingCenter_Business;
-
+using System.Drawing;
 namespace Training_Center_Management_System
 {
     public partial class frmAddEditEnrollment : Form
@@ -18,16 +18,31 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _Mode = enMode.AddNew;
-            clsTheme.ApplyTheme(this);
-            btnSave.BackColor = clsTheme.Accent;
+            _ApplyTheme();
+            lblAddStudent.Image = new Bitmap (Properties.Resources.icoPlus_Colored, new Size(16, 16));
+            lblAddStudent.ImageAlign = ContentAlignment.MiddleLeft;
+            lblAddStudent.TextAlign = ContentAlignment.MiddleLeft;
+            lblAddStudent.Padding = new Padding(20, 0, 0, 0);
         }
         public frmAddEditEnrollment(int EnrollmentID)
         {
             InitializeComponent();
             _Mode = enMode.Update;
             _EnrollmentID = EnrollmentID;
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSave.BackColor = clsTheme.Accent;
+            btnSave.Image = Properties.Resources.icoSave;
+            btnSave.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
         private bool _FillCoursesComboBox()
         {

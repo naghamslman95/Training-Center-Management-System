@@ -10,10 +10,17 @@ namespace Training_Center_Management_System
         public frmLogin()
         {
             InitializeComponent();
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnLogin.BackColor = clsTheme.Accent;
+            btnLogin.Image = Properties.Resources.icoLogin;
+            btnLogin.ImageAlign = ContentAlignment.MiddleCenter;
+            btnLogin.TextAlign = ContentAlignment.MiddleCenter;
+            btnLogin.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
-
         private void btnLogin_Click(object sender, EventArgs e)
         {
             try

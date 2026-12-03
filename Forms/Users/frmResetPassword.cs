@@ -2,6 +2,7 @@
 using System.ComponentModel;
 using System.Windows.Forms;
 using TrainingCenter_Business;
+using System.Drawing;
 
 namespace Training_Center_Management_System
 {
@@ -13,10 +14,21 @@ namespace Training_Center_Management_System
         {
             InitializeComponent();
             _UserID = UserID;
+            _ApplyTheme();
+        }
+        private void _ApplyTheme()
+        {
             clsTheme.ApplyTheme(this);
             btnSave.BackColor = clsTheme.Accent;
+            btnSave.Image = Properties.Resources.icoSave;
+            btnSave.ImageAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextAlign = ContentAlignment.MiddleCenter;
+            btnSave.TextImageRelation = TextImageRelation.ImageBeforeText;
+            btnClose.Image = Properties.Resources.icoClose;
+            btnClose.ImageAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextAlign = ContentAlignment.MiddleCenter;
+            btnClose.TextImageRelation = TextImageRelation.ImageBeforeText;
         }
-
         private void frmResetPassword_Load(object sender, EventArgs e)
         {
             if (!ucUserInfo1.LoadUserInfo(_UserID))
