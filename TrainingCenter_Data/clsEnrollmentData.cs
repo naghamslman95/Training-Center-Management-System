@@ -358,6 +358,18 @@ namespace TrainingCenter_Data
                 return Convert.ToInt32(result);
             }
         }
+        public static int GetActiveEnrollmentsCount()
+        {
+            string query = @"Select Count (Enrollments.EnrollmentID) from Enrollments 
+                             WHERE EnrollmentStatus = 1 ";
+            using (SqlConnection connection = new SqlConnection(clsDataAccessSettings.ConnectionString))
+            using (SqlCommand command = new SqlCommand(query, connection))
+            {
+                connection.Open();
 
+                object result = command.ExecuteScalar();
+                return Convert.ToInt32(result);
+            }
+        }
     }
 }

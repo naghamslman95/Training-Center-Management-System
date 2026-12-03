@@ -269,6 +269,9 @@ namespace TrainingCenter_Business
         {
             return clsEnrollmentData.ActiveEnrollmentsPerInstructor(InstructorID);
         }
-
+        public static int GetActiveEnrollmentsCount()
+        {
+            return clsEnrollmentData.GetActiveEnrollmentsCount();
+        }
     }
 }
