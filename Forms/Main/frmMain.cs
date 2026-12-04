@@ -14,6 +14,11 @@ namespace Training_Center_Management_System
             ApplyThemeOnMenuStrip();
             ApplyMenuPadding();
             AddIconsToMenu();
+            clsTheme.ApplyCardTheme(pnlStudentsCard, lblStudentsCount, lblStudentsTitle);
+            clsTheme.ApplyCardTheme(pnlCoursesCard, lblCoursesCount, lblCoursesTitle);
+            clsTheme.ApplyCardTheme(pnlInstructorsCard, lblInstructorsCount, lblInstructorsTitle);
+            clsTheme.ApplyCardTheme(pnlActiveEnrollmentsCard, lblActiveEnrollmentsCount, lblActiveEnrollmentsTitle);
+            FillCards();
             this.DoubleBuffered = true;
         }
         private void ApplyThemeOnMenuStrip()
@@ -60,6 +65,13 @@ namespace Training_Center_Management_System
             currentUserInfoToolStripMenuItem.Image = Properties.Resources.icoInfo;
             changePasswordToolStripMenuItem.Image = Properties.Resources.icoPasswordUser;
             logoutToolStripMenuItem.Image = Properties.Resources.icoLogout;
+        }
+        private void FillCards()
+        {
+            lblStudentsCount.Text = clsStudent.GetAllStudents().Rows.Count.ToString();
+            lblCoursesCount.Text = clsCourse.GetAllCourses().Rows.Count.ToString();
+            lblInstructorsCount.Text = clsInstructor.GetAllInstructors().Rows.Count.ToString();
+            lblActiveEnrollmentsCount.Text = clsEnrollment.GetActiveEnrollmentsCount().ToString();
         }
         private void monthlyReportToolStripMenuItem_Click(object sender, EventArgs e)
         {
@@ -178,6 +190,11 @@ namespace Training_Center_Management_System
         {
             frmChangePassword frm = new frmChangePassword();
             frm.ShowDialog();
+        }
+
+        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

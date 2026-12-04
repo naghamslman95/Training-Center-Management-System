@@ -51,12 +51,32 @@
             this.pnlTimeAndUser = new System.Windows.Forms.Panel();
             this.lblUserTxt = new System.Windows.Forms.Label();
             this.timer1 = new System.Windows.Forms.Timer(this.components);
-            this.panel1 = new System.Windows.Forms.Panel();
+            this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
+            this.pnlStudentsCard = new System.Windows.Forms.Panel();
+            this.pnlInstructorsCard = new System.Windows.Forms.Panel();
+            this.pnlCoursesCard = new System.Windows.Forms.Panel();
+            this.pnlActiveEnrollmentsCard = new System.Windows.Forms.Panel();
+            this.lblStudentsCount = new System.Windows.Forms.Label();
+            this.lblStudentsTitle = new System.Windows.Forms.Label();
+            this.lblInstructorsCount = new System.Windows.Forms.Label();
+            this.lblInstructorsTitle = new System.Windows.Forms.Label();
+            this.lblCoursesCount = new System.Windows.Forms.Label();
+            this.lblCoursesTitle = new System.Windows.Forms.Label();
+            this.lblActiveEnrollmentsCount = new System.Windows.Forms.Label();
+            this.lblActiveEnrollmentsTitle = new System.Windows.Forms.Label();
+            this.tableLayoutPanel3 = new System.Windows.Forms.TableLayoutPanel();
             this.label2 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.menuStrip1.SuspendLayout();
             this.pnlTimeAndUser.SuspendLayout();
-            this.panel1.SuspendLayout();
+            this.tableLayoutPanel1.SuspendLayout();
+            this.tableLayoutPanel2.SuspendLayout();
+            this.pnlStudentsCard.SuspendLayout();
+            this.pnlInstructorsCard.SuspendLayout();
+            this.pnlCoursesCard.SuspendLayout();
+            this.pnlActiveEnrollmentsCard.SuspendLayout();
+            this.tableLayoutPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -76,7 +96,7 @@
             this.accountSettingsToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(126, 406);
+            this.menuStrip1.Size = new System.Drawing.Size(115, 406);
             this.menuStrip1.TabIndex = 1;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -150,21 +170,21 @@
             // monthlyReportToolStripMenuItem
             // 
             this.monthlyReportToolStripMenuItem.Name = "monthlyReportToolStripMenuItem";
-            this.monthlyReportToolStripMenuItem.Size = new System.Drawing.Size(163, 22);
+            this.monthlyReportToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.monthlyReportToolStripMenuItem.Text = "&Monthly Report";
             this.monthlyReportToolStripMenuItem.Click += new System.EventHandler(this.monthlyReportToolStripMenuItem_Click);
             // 
             // instructorReportToolStripMenuItem
             // 
             this.instructorReportToolStripMenuItem.Name = "instructorReportToolStripMenuItem";
-            this.instructorReportToolStripMenuItem.Size = new System.Drawing.Size(163, 22);
+            this.instructorReportToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.instructorReportToolStripMenuItem.Text = "I&nstructor Report";
             this.instructorReportToolStripMenuItem.Click += new System.EventHandler(this.instructorReportToolStripMenuItem_Click);
             // 
             // courseStatisticsToolStripMenuItem
             // 
             this.courseStatisticsToolStripMenuItem.Name = "courseStatisticsToolStripMenuItem";
-            this.courseStatisticsToolStripMenuItem.Size = new System.Drawing.Size(163, 22);
+            this.courseStatisticsToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
             this.courseStatisticsToolStripMenuItem.Text = "Co&urse Statistics";
             this.courseStatisticsToolStripMenuItem.Click += new System.EventHandler(this.courseToolStripMenuItem_Click);
             // 
@@ -222,7 +242,7 @@
             this.lblUser.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblUser.AutoSize = true;
-            this.lblUser.Location = new System.Drawing.Point(563, 10);
+            this.lblUser.Location = new System.Drawing.Point(737, 10);
             this.lblUser.Name = "lblUser";
             this.lblUser.Size = new System.Drawing.Size(25, 13);
             this.lblUser.TabIndex = 8;
@@ -234,9 +254,9 @@
             this.pnlTimeAndUser.Controls.Add(this.lblUser);
             this.pnlTimeAndUser.Controls.Add(this.lblDate);
             this.pnlTimeAndUser.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.pnlTimeAndUser.Location = new System.Drawing.Point(126, 370);
+            this.pnlTimeAndUser.Location = new System.Drawing.Point(115, 370);
             this.pnlTimeAndUser.Name = "pnlTimeAndUser";
-            this.pnlTimeAndUser.Size = new System.Drawing.Size(674, 36);
+            this.pnlTimeAndUser.Size = new System.Drawing.Size(848, 36);
             this.pnlTimeAndUser.TabIndex = 9;
             // 
             // lblUserTxt
@@ -244,7 +264,7 @@
             this.lblUserTxt.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.lblUserTxt.AutoSize = true;
-            this.lblUserTxt.Location = new System.Drawing.Point(531, 10);
+            this.lblUserTxt.Location = new System.Drawing.Point(705, 10);
             this.lblUserTxt.Name = "lblUserTxt";
             this.lblUserTxt.Size = new System.Drawing.Size(35, 13);
             this.lblUserTxt.TabIndex = 9;
@@ -256,43 +276,205 @@
             this.timer1.Interval = 1000;
             this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
             // 
-            // panel1
+            // tableLayoutPanel1
             // 
-            this.panel1.Anchor = System.Windows.Forms.AnchorStyles.None;
-            this.panel1.Controls.Add(this.label2);
-            this.panel1.Controls.Add(this.pictureBox1);
-            this.panel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(244)))), ((int)(((byte)(249)))), ((int)(((byte)(249)))));
-            this.panel1.Location = new System.Drawing.Point(346, 91);
-            this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(187, 172);
-            this.panel1.TabIndex = 13;
+            this.tableLayoutPanel1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tableLayoutPanel1.ColumnCount = 1;
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel1.Controls.Add(this.tableLayoutPanel3, 0, 0);
+            this.tableLayoutPanel1.Controls.Add(this.tableLayoutPanel2, 0, 1);
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(204, 0);
+            this.tableLayoutPanel1.Name = "tableLayoutPanel1";
+            this.tableLayoutPanel1.RowCount = 2;
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 120F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(678, 302);
+            this.tableLayoutPanel1.TabIndex = 14;
+            this.tableLayoutPanel1.Paint += new System.Windows.Forms.PaintEventHandler(this.tableLayoutPanel1_Paint);
+            // 
+            // tableLayoutPanel2
+            // 
+            this.tableLayoutPanel2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
+            | System.Windows.Forms.AnchorStyles.Left) 
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tableLayoutPanel2.ColumnCount = 4;
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.Controls.Add(this.pnlActiveEnrollmentsCard, 3, 0);
+            this.tableLayoutPanel2.Controls.Add(this.pnlCoursesCard, 2, 0);
+            this.tableLayoutPanel2.Controls.Add(this.pnlInstructorsCard, 1, 0);
+            this.tableLayoutPanel2.Controls.Add(this.pnlStudentsCard, 0, 0);
+            this.tableLayoutPanel2.Location = new System.Drawing.Point(8, 190);
+            this.tableLayoutPanel2.Margin = new System.Windows.Forms.Padding(8);
+            this.tableLayoutPanel2.Name = "tableLayoutPanel2";
+            this.tableLayoutPanel2.RowCount = 1;
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 20F));
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(662, 104);
+            this.tableLayoutPanel2.TabIndex = 15;
+            // 
+            // pnlStudentsCard
+            // 
+            this.pnlStudentsCard.Controls.Add(this.lblStudentsTitle);
+            this.pnlStudentsCard.Controls.Add(this.lblStudentsCount);
+            this.pnlStudentsCard.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlStudentsCard.Location = new System.Drawing.Point(3, 3);
+            this.pnlStudentsCard.Name = "pnlStudentsCard";
+            this.pnlStudentsCard.Size = new System.Drawing.Size(159, 98);
+            this.pnlStudentsCard.TabIndex = 0;
+            // 
+            // pnlInstructorsCard
+            // 
+            this.pnlInstructorsCard.Controls.Add(this.lblInstructorsTitle);
+            this.pnlInstructorsCard.Controls.Add(this.lblInstructorsCount);
+            this.pnlInstructorsCard.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlInstructorsCard.Location = new System.Drawing.Point(168, 3);
+            this.pnlInstructorsCard.Name = "pnlInstructorsCard";
+            this.pnlInstructorsCard.Size = new System.Drawing.Size(159, 98);
+            this.pnlInstructorsCard.TabIndex = 1;
+            // 
+            // pnlCoursesCard
+            // 
+            this.pnlCoursesCard.Controls.Add(this.lblCoursesTitle);
+            this.pnlCoursesCard.Controls.Add(this.lblCoursesCount);
+            this.pnlCoursesCard.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlCoursesCard.Location = new System.Drawing.Point(333, 3);
+            this.pnlCoursesCard.Name = "pnlCoursesCard";
+            this.pnlCoursesCard.Size = new System.Drawing.Size(159, 98);
+            this.pnlCoursesCard.TabIndex = 2;
+            // 
+            // pnlActiveEnrollmentsCard
+            // 
+            this.pnlActiveEnrollmentsCard.Controls.Add(this.lblActiveEnrollmentsTitle);
+            this.pnlActiveEnrollmentsCard.Controls.Add(this.lblActiveEnrollmentsCount);
+            this.pnlActiveEnrollmentsCard.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlActiveEnrollmentsCard.Location = new System.Drawing.Point(498, 3);
+            this.pnlActiveEnrollmentsCard.Name = "pnlActiveEnrollmentsCard";
+            this.pnlActiveEnrollmentsCard.Size = new System.Drawing.Size(161, 98);
+            this.pnlActiveEnrollmentsCard.TabIndex = 3;
+            // 
+            // lblStudentsCount
+            // 
+            this.lblStudentsCount.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblStudentsCount.Location = new System.Drawing.Point(0, 0);
+            this.lblStudentsCount.Name = "lblStudentsCount";
+            this.lblStudentsCount.Size = new System.Drawing.Size(159, 98);
+            this.lblStudentsCount.TabIndex = 1;
+            this.lblStudentsCount.Text = "000";
+            this.lblStudentsCount.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblStudentsTitle
+            // 
+            this.lblStudentsTitle.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.lblStudentsTitle.Location = new System.Drawing.Point(0, 73);
+            this.lblStudentsTitle.Name = "lblStudentsTitle";
+            this.lblStudentsTitle.Size = new System.Drawing.Size(159, 25);
+            this.lblStudentsTitle.TabIndex = 2;
+            this.lblStudentsTitle.Text = "Students";
+            this.lblStudentsTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblInstructorsCount
+            // 
+            this.lblInstructorsCount.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblInstructorsCount.Location = new System.Drawing.Point(0, 0);
+            this.lblInstructorsCount.Name = "lblInstructorsCount";
+            this.lblInstructorsCount.Size = new System.Drawing.Size(159, 98);
+            this.lblInstructorsCount.TabIndex = 1;
+            this.lblInstructorsCount.Text = "000";
+            this.lblInstructorsCount.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblInstructorsTitle
+            // 
+            this.lblInstructorsTitle.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.lblInstructorsTitle.Location = new System.Drawing.Point(0, 73);
+            this.lblInstructorsTitle.Name = "lblInstructorsTitle";
+            this.lblInstructorsTitle.Size = new System.Drawing.Size(159, 25);
+            this.lblInstructorsTitle.TabIndex = 2;
+            this.lblInstructorsTitle.Text = "Instructors";
+            this.lblInstructorsTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblCoursesCount
+            // 
+            this.lblCoursesCount.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblCoursesCount.Location = new System.Drawing.Point(0, 0);
+            this.lblCoursesCount.Name = "lblCoursesCount";
+            this.lblCoursesCount.Size = new System.Drawing.Size(159, 98);
+            this.lblCoursesCount.TabIndex = 1;
+            this.lblCoursesCount.Text = "000";
+            this.lblCoursesCount.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblCoursesTitle
+            // 
+            this.lblCoursesTitle.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.lblCoursesTitle.Location = new System.Drawing.Point(0, 73);
+            this.lblCoursesTitle.Name = "lblCoursesTitle";
+            this.lblCoursesTitle.Size = new System.Drawing.Size(159, 25);
+            this.lblCoursesTitle.TabIndex = 2;
+            this.lblCoursesTitle.Text = "Courses";
+            this.lblCoursesTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblActiveEnrollmentsCount
+            // 
+            this.lblActiveEnrollmentsCount.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblActiveEnrollmentsCount.Location = new System.Drawing.Point(0, 0);
+            this.lblActiveEnrollmentsCount.Name = "lblActiveEnrollmentsCount";
+            this.lblActiveEnrollmentsCount.Size = new System.Drawing.Size(161, 98);
+            this.lblActiveEnrollmentsCount.TabIndex = 1;
+            this.lblActiveEnrollmentsCount.Text = "000";
+            this.lblActiveEnrollmentsCount.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // lblActiveEnrollmentsTitle
+            // 
+            this.lblActiveEnrollmentsTitle.Dock = System.Windows.Forms.DockStyle.Bottom;
+            this.lblActiveEnrollmentsTitle.Location = new System.Drawing.Point(0, 73);
+            this.lblActiveEnrollmentsTitle.Name = "lblActiveEnrollmentsTitle";
+            this.lblActiveEnrollmentsTitle.Size = new System.Drawing.Size(161, 25);
+            this.lblActiveEnrollmentsTitle.TabIndex = 2;
+            this.lblActiveEnrollmentsTitle.Text = "Active Enrollments";
+            this.lblActiveEnrollmentsTitle.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // tableLayoutPanel3
+            // 
+            this.tableLayoutPanel3.ColumnCount = 1;
+            this.tableLayoutPanel3.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel3.Controls.Add(this.label2, 0, 1);
+            this.tableLayoutPanel3.Controls.Add(this.pictureBox1, 0, 0);
+            this.tableLayoutPanel3.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanel3.Location = new System.Drawing.Point(3, 3);
+            this.tableLayoutPanel3.Name = "tableLayoutPanel3";
+            this.tableLayoutPanel3.RowCount = 2;
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel3.RowStyles.Add(new System.Windows.Forms.RowStyle());
+            this.tableLayoutPanel3.Size = new System.Drawing.Size(672, 176);
+            this.tableLayoutPanel3.TabIndex = 20;
             // 
             // label2
             // 
-            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
-            this.label2.AutoSize = true;
+            this.label2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold);
             this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(23, 133);
+            this.label2.Location = new System.Drawing.Point(3, 103);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(155, 26);
-            this.label2.TabIndex = 10;
+            this.label2.Size = new System.Drawing.Size(666, 73);
+            this.label2.TabIndex = 14;
             this.label2.Text = "WELCOME :)";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
-            | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
             this.pictureBox1.BackColor = System.Drawing.Color.Transparent;
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pictureBox1.Image = global::Training_Center_Management_System.Properties.Resources.logo_transparent;
-            this.pictureBox1.Location = new System.Drawing.Point(36, 12);
+            this.pictureBox1.Location = new System.Drawing.Point(3, 3);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(121, 107);
+            this.pictureBox1.Size = new System.Drawing.Size(666, 97);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox1.TabIndex = 12;
+            this.pictureBox1.TabIndex = 13;
             this.pictureBox1.TabStop = false;
             // 
             // frmMain
@@ -300,8 +482,8 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(800, 406);
-            this.Controls.Add(this.panel1);
+            this.ClientSize = new System.Drawing.Size(963, 406);
+            this.Controls.Add(this.tableLayoutPanel1);
             this.Controls.Add(this.pnlTimeAndUser);
             this.Controls.Add(this.lblDatetime);
             this.Controls.Add(this.menuStrip1);
@@ -314,8 +496,13 @@
             this.menuStrip1.PerformLayout();
             this.pnlTimeAndUser.ResumeLayout(false);
             this.pnlTimeAndUser.PerformLayout();
-            this.panel1.ResumeLayout(false);
-            this.panel1.PerformLayout();
+            this.tableLayoutPanel1.ResumeLayout(false);
+            this.tableLayoutPanel2.ResumeLayout(false);
+            this.pnlStudentsCard.ResumeLayout(false);
+            this.pnlInstructorsCard.ResumeLayout(false);
+            this.pnlCoursesCard.ResumeLayout(false);
+            this.pnlActiveEnrollmentsCard.ResumeLayout(false);
+            this.tableLayoutPanel3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -336,7 +523,6 @@
         private System.Windows.Forms.Label lblDate;
         private System.Windows.Forms.Label lblUser;
         private System.Windows.Forms.Panel pnlTimeAndUser;
-        private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.ToolStripMenuItem instructorsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem peopleToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem usersToolStripMenuItem;
@@ -347,8 +533,23 @@
         private System.Windows.Forms.ToolStripMenuItem currentUserInfoToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem changePasswordToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem logoutToolStripMenuItem;
-        private System.Windows.Forms.Panel panel1;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel2;
+        private System.Windows.Forms.Panel pnlActiveEnrollmentsCard;
+        private System.Windows.Forms.Label lblActiveEnrollmentsTitle;
+        private System.Windows.Forms.Label lblActiveEnrollmentsCount;
+        private System.Windows.Forms.Panel pnlCoursesCard;
+        private System.Windows.Forms.Label lblCoursesTitle;
+        private System.Windows.Forms.Label lblCoursesCount;
+        private System.Windows.Forms.Panel pnlInstructorsCard;
+        private System.Windows.Forms.Label lblInstructorsTitle;
+        private System.Windows.Forms.Label lblInstructorsCount;
+        private System.Windows.Forms.Panel pnlStudentsCard;
+        private System.Windows.Forms.Label lblStudentsTitle;
+        private System.Windows.Forms.Label lblStudentsCount;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel3;
         private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.PictureBox pictureBox1;
     }
 }
 

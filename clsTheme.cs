@@ -17,12 +17,14 @@ namespace Training_Center_Management_System
         public static readonly Color SelectionBackColor = ColorTranslator.FromHtml("#B2DFDB");
         public static readonly Color AlternateRow = ColorTranslator.FromHtml("#E6F2F2");
         public static readonly Color Accent = Color.FromArgb(218, 86, 30);
+        public static readonly Color DisabledBack = Color.FromArgb(213, 220, 220);
+
         public static readonly Font MenuFont = new Font("Segoe UI", 11, FontStyle.Regular);
         public static readonly Font MainFont = new Font("Segoe UI", 9, FontStyle.Regular);
         public static readonly Font TitleFont = new Font("Segoe UI", 16, FontStyle.Bold);
         public static readonly Font ButtonFont = new Font("Segoe UI", 9, FontStyle.Bold);
-        public static readonly Color DisabledBack = Color.FromArgb(213, 220, 220);
-
+        public static readonly Font DashboardNumberFont = new Font("Segoe UI", 28, FontStyle.Bold);
+       
         private static readonly Dictionary<Button, Color> _enabledColors = new Dictionary<Button, Color>();
 
         private static void _Button_EnabledChanged(object sender, EventArgs e)
@@ -82,5 +84,19 @@ namespace Training_Center_Management_System
                 _ApplyToChildren(ctrl);
             }
         }
+
+        public static void ApplyCardTheme(Panel card, Label lblCount, Label lblTitle)
+        {
+            card.BackColor = Color.White;
+
+            lblCount.BackColor = card.BackColor;
+            lblCount.ForeColor = Primary;
+            lblCount.Font = DashboardNumberFont;
+
+            lblTitle.BackColor = card.BackColor;
+            lblTitle.ForeColor = TextColor;
+            lblTitle.Font = MenuFont;
+        }
+    
     }
 }
