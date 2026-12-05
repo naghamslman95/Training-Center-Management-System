@@ -46,10 +46,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="clsMenuColorTable.cs" />
-    <Compile Include="clsTheme.cs" />
-    <Compile Include="Forms\GlobalClasses\clsGlobal.cs" />
-    <Compile Include="Forms\GlobalClasses\clsValidation.cs" />
+    <Compile Include="Theme\clsMenuColorTable.cs" />
+    <Compile Include="Theme\clsTheme.cs" />
+    <Compile Include="GlobalClasses\clsGlobal.cs" />
+    <Compile Include="GlobalClasses\clsValidation.cs" />
     <Compile Include="Forms\Main\frmMain.cs">
       <SubType>Form</SubType>
     </Compile>
