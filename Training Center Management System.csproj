@@ -427,33 +427,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="Resources\logo..png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\logo.1.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\background.jpeg" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\logo...png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\logo....png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\logo.....png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\teal.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\backgroundTeal.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="Resources\backgroundTeal1.png" />
-  </ItemGroup>
-  <ItemGroup>
     <ProjectReference Include="TrainingCenter_Business\TrainingCenter_Business.csproj">
       <Project>{0f104f09-4b72-437c-aed1-c620d7af56ff}</Project>
       <Name>TrainingCenter_Business</Name>
