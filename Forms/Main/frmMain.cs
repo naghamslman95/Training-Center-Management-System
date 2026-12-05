@@ -118,18 +118,21 @@ namespace Training_Center_Management_System
         {
             frmCourses frm = new frmCourses();
             frm.ShowDialog();
+            FillCards();
         }
 
         private void studentsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmStudentsList frm = new frmStudentsList();
             frm.ShowDialog();
+            FillCards();
         }
 
         private void instructorsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmInstructors frm = new frmInstructors();
             frm.ShowDialog();
+            FillCards();
         }
 
         private void peopleToolStripMenuItem_Click(object sender, EventArgs e)
@@ -153,14 +156,16 @@ namespace Training_Center_Management_System
         {
             frmEnrollments frm = new frmEnrollments();
             frm.ShowDialog();
+            FillCards();
         }
 
         private void paymentsToolStripMenuItem_Click(object sender, EventArgs e)
         {
             frmPayments frm = new frmPayments();
             frm.ShowDialog();
+            FillCards();
         }
-        
+
         private bool _IsAdmin()
         {
             return (clsGlobal.CurrentUser.Role == clsUser.enRole.Admin);
@@ -192,9 +197,5 @@ namespace Training_Center_Management_System
             frm.ShowDialog();
         }
 
-        private void tableLayoutPanel1_Paint(object sender, PaintEventArgs e)
-        {
-
-        }
     }
 }
