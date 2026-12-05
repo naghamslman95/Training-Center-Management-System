@@ -2,7 +2,30 @@
 
 A Windows desktop application for managing a training center: students, instructors, courses, enrollments, and payments.
 
-> **Status:** in development.
+> **Status:** core features complete. The project is actively maintained and keeps growing as I learn new things.
+
+## Screenshots
+
+| Login | Main (Dashboard) |
+|---|---|
+| ![Login](docs/screenshots/login.png) | ![Main window with dashboard](docs/screenshots/main.png) |
+
+| Courses list | Add course |
+|---|---|
+| ![Courses list](docs/screenshots/courses.png) | ![Add course form](docs/screenshots/add-course.png) |
+
+**Monthly report**
+
+![Monthly report](docs/screenshots/monthly-report.png)
+
+## Features
+
+- Manage people, students, instructors, courses, enrollments, and payments
+- Multiple payments per enrollment, with enrollment status (Active, Cancelled, Completed)
+- Dashboard with live counts on the main window
+- Reports: monthly report, course statistics, instructor report
+- Two roles: **Admin** (full access, including Users and Reports) and **Employee**
+- Passwords stored as salted PBKDF2 hashes
 
 ## Tech Stack
 
@@ -39,7 +62,7 @@ The connection string uses Windows Authentication, so no password is stored in t
 
 ## Demo Accounts
 
-These accounts are created by the seed scripts, for trying the application (the login screen is still in development):
+These accounts are created by the seed scripts, for trying the application:
 
 | Username | Password | Role | Created by |
 |---|---|---|---|
@@ -67,3 +90,7 @@ BEGIN
 END
 GO
 ```
+
+## Credits
+
+Icons by [Tabler Icons](https://tabler.io/icons), licensed under the MIT License.
