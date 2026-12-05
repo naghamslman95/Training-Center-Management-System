@@ -8,15 +8,15 @@ A Windows desktop application for managing a training center: students, instruct
 
 | Login | Main (Dashboard) |
 |---|---|
-| ![Login](docs/screenshots/login.png) | ![Main window with dashboard](docs/screenshots/main.png) |
+| ![Login](Screenshots/login.png) | ![Main window with dashboard](Screenshots/main.png) |
 
 | Courses list | Add course |
 |---|---|
-| ![Courses list](docs/screenshots/courses.png) | ![Add course form](docs/screenshots/add-course.png) |
+| ![Courses list](Screenshots/courses.png) | ![Add course form](Screenshots/add-course.png) |
 
 **Monthly report**
 
-![Monthly report](docs/screenshots/monthly-report.png)
+![Monthly report](Screenshots/monthly-report.png)
 
 ## Features
 
